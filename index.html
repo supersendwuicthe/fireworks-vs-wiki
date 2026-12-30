@@ -1,0 +1,1495 @@
+<!DOCTYPE html><html lang="en" data-lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Fireworks wiki</title>
+<meta name="description" content="Wiki of Fireworks, a Vintage Story mod, in English and French: recipes, tubes, shells, effects, accidents and server settings."><meta property="og:title" content="Fireworks wiki"><meta property="og:description" content="Wiki of the Vintage Story mod, in English and French.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=MedievalSharp&family=Source+Sans+3:wght@400;600&display=swap"><style>
+:root{color-scheme:dark;--bg:#130b07;--up:#20130c;--line:#4a3323;--ink:#f4ebdc;--dim:#c4b29b;--hot:#f6de58}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--hot)}a:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+h1,h2{font-family:MedievalSharp,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+html[data-lang=en] [data-l=fr],html[data-lang=fr] [data-l=en]{display:none}
+.sw{position:absolute;z-index:3;top:14px;right:16px;display:flex;gap:6px}
+.sw button{font:600 16px "Source Sans 3",system-ui,sans-serif;min-height:44px;padding:0 14px;border:1px solid #8a7358;border-radius:4px;background:#130b07cc;color:var(--ink);cursor:pointer}.sw button[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:#130b07}
+header{background:linear-gradient(#130b0700 55%,#130b07),url(hero.jpg) 62% 5%/cover;min-height:min(56vw,480px);display:flex;align-items:center;padding:70px 20px 40px}
+.hero{width:100%;max-width:1200px;margin:0 auto}.hero h1{font-size:clamp(48px,8vw,92px)}.hero p{margin:8px 0 0;font-size:20px;text-shadow:0 1px 6px #000}.hero .v{font-size:16px;color:var(--dim)}
+.home{max-width:1240px;margin:0 auto;padding:10px 20px 50px}.go{font:400 28px MedievalSharp,Georgia,serif;margin:0 0 16px}
+.grid{columns:3 300px;column-gap:28px}.g{break-inside:avoid;margin:0 0 26px}.g h2{font-size:21px;color:var(--hot);margin:0 0 8px}
+.g ul{list-style:none;margin:0;padding:0}.g li a{display:block;padding:10px 14px;margin:0 0 6px;background:var(--up);border-radius:4px;color:var(--ink);text-decoration:none}.g li a:hover{background:#3a2416}.g b{display:block;font-weight:600}.g span{color:var(--dim);font-size:15px}
+.note{color:var(--dim);max-width:70ch;margin:0}.wrap{max-width:1240px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:minmax(0,1fr);gap:48px}
+aside{display:none}section{padding:34px 0 26px;border-top:1px solid var(--line)}section>h2{font-size:34px;margin:0 0 14px}
+section p,section ul,section ol{max-width:70ch;margin:0 0 14px}section li{margin:0 0 6px}section strong{color:#fff}ul,ol{padding-left:22px}
+.scroll{overflow-x:auto;margin:0 0 18px}table{border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--hot);font-weight:600}td+td,th+th{padding-left:10px}
+code{background:var(--up);padding:1px 6px;border-radius:3px;font-size:.92em;overflow-wrap:anywhere}
+footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed;right:16px;bottom:16px;z-index:2;background:var(--hot);color:#130b07;font-weight:600;text-decoration:none;padding:11px 18px;border-radius:4px;box-shadow:0 2px 14px #000a}body:not(.low) .up{visibility:hidden}
+@media(min-width:980px){.wrap{grid-template-columns:230px minmax(0,1fr)}aside{display:block;position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:34px 0;font-size:16px}aside p{margin:14px 0 2px;color:var(--dim);font-size:14px}aside a{display:block;padding:3px 10px;color:var(--ink);text-decoration:none;border-radius:3px}aside a:hover{background:var(--up)}aside a.on{background:var(--hot);color:#130b07}}
+@media(max-width:600px){table{font-size:15px}header{min-height:420px;align-items:flex-end;padding-bottom:26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style></head><body>
+<div class="sw" role="group" aria-label="Language"><button data-to="en">English</button><button data-to="fr">Français</button></div>
+<div class="lang" data-l="en" lang="en">
+<header id="en-menu"><div class="hero"><h1>Fireworks</h1><p>Wiki of the Vintage Story mod</p><p class="v">Version 1.3.0, Vintage Story 1.22.8</p></div></header>
+<nav class="home" aria-label="Topics"><p class="go">Choose a topic</p><div class="grid"><div class="g"><h2>Start</h2><ul><li><a href="#en-first-launch"><b>Your first launch</b><span>5 steps</span></a></li><li><a href="#en-tubes"><b>Tubes and powder</b><span>Recipes, safe powder, heights</span></a></li></ul></div><div class="g"><h2>Make shells</h2><ul><li><a href="#en-stars"><b>Stars</b><span>6 colors, 5 effects</span></a></li><li><a href="#en-shell"><b>Building a shell</b><span>Half shell, guides, double ball</span></a></li><li><a href="#en-effects"><b>Shell effects and tails</b><span>6 effects, 4 tails</span></a></li><li><a href="#en-crate"><b>Crate of shells</b><span>With Carry On</span></a></li></ul></div><div class="g"><h2>Launch</h2><ul><li><a href="#en-several-tubes"><b>Launching several tubes</b><span>Synchro cord and ground fuses</span></a></li><li><a href="#en-tilting"><b>Tilting a tube</b><span>From straight up to flat</span></a></li><li><a href="#en-small-shells"><b>Small shells in a big tube</b><span>Up to 16 shells at once</span></a></li><li><a href="#en-fountains"><b>Star fountains</b><span>Stars without powder</span></a></li><li><a href="#en-sparklers"><b>Sparklers</b><span>Effects, pies and bread</span></a></li></ul></div><div class="g"><h2>Play with danger</h2><ul><li><a href="#en-cannonball"><b>Human cannonball</b><span>Climb in, take off</span></a></li><li><a href="#en-by-hand"><b>Lighting a shell by hand</b><span>5 seconds, hot potato</span></a></li><li><a href="#en-accidents"><b>Accidents</b><span>What burns, what hurts</span></a></li><li><a href="#en-fire"><b>Fire and bombs</b><span>What can go off by itself</span></a></li></ul></div><div class="g"><h2>World and server</h2><ul><li><a href="#en-rain"><b>Rain and parchment</b><span>Keep your tubes dry</span></a></li><li><a href="#en-animals"><b>Animals, soot and smoke</b><span>Also soot and smoke</span></a></li><li><a href="#en-servers"><b>Creative mode and servers</b><span>Commands and settings</span></a></li></ul></div></div><p class="note">Spoilers: the game does not show any of this. Values are the defaults of the mod. Distances are in blocks.</p><p>Sizes are written S (small), M (medium) and L (large). "Powder" means blasting powder.</p></nav>
+<div class="wrap"><aside aria-label="Topics"><p>Start</p><a href="#en-first-launch">Your first launch</a><a href="#en-tubes">Tubes and powder</a><p>Make shells</p><a href="#en-stars">Stars</a><a href="#en-shell">Building a shell</a><a href="#en-effects">Shell effects and tails</a><a href="#en-crate">Crate of shells</a><p>Launch</p><a href="#en-several-tubes">Launching several tubes</a><a href="#en-tilting">Tilting a tube</a><a href="#en-small-shells">Small shells in a big tube</a><a href="#en-fountains">Star fountains</a><a href="#en-sparklers">Sparklers</a><p>Play with danger</p><a href="#en-cannonball">Human cannonball</a><a href="#en-by-hand">Lighting a shell by hand</a><a href="#en-accidents">Accidents</a><a href="#en-fire">Fire and bombs</a><p>World and server</p><a href="#en-rain">Rain and parchment</a><a href="#en-animals">Animals, soot and smoke</a><a href="#en-servers">Creative mode and servers</a></aside><main><section id="en-first-launch"><h2>Your first launch</h2>
+<ol>
+<li>Place an S tube outside, on stone or bare soil. Grass can catch fire if something goes wrong.</li>
+<li>Right click with powder, 2 times.</li>
+<li>Right click with an S shell. After that, no more powder can be added.</li>
+<li>Hold right click on the tube with a torch, a firestarter or a lit sparkler.</li>
+<li>Step back. It launches after 5 seconds.</li>
+</ol>
+<p>To unload a tube, right click with an empty hand: the shell comes out first, then the powder. Breaking the tube gives everything back.</p>
+<p>A block holds up to four S tubes, one per corner. M and L tubes take the whole block, and an L needs a free block above it.</p>
+</section><section id="en-tubes"><h2>Tubes and powder</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tube</th>
+<th>Planks</th>
+<th>Hoops</th>
+<th>Metal plates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S</td>
+<td>6</td>
+<td>2</td>
+<td>none</td>
+</tr>
+<tr>
+<td>M</td>
+<td>12</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>L</td>
+<td>20</td>
+<td>4</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+<p>Planks go in the left and right columns, hoops in the middle one. Plates go in the bottom row: in the middle for the M, in both corners for the L. Use a single wood and a single metal. The wood only changes the look.</p>
+<p><strong>The metal of the hoops decides how much powder is safe.</strong> Each powder above that adds a 25% risk of blowing up on the ground.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Safe powder</th>
+<th>S</th>
+<th>M</th>
+<th>L</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gold, silver</td>
+<td>2</td>
+<td>5</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Bronzes</td>
+<td>3</td>
+<td>6</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Iron, meteoric iron</td>
+<td>4</td>
+<td>7</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Steel</td>
+<td>5</td>
+<td>8</td>
+<td>16</td>
+</tr>
+<tr>
+<td><strong>Most the tube accepts</strong></td>
+<td>7</td>
+<td>12</td>
+<td>20</td>
+</tr>
+<tr>
+<td><strong>Height per powder</strong></td>
+<td>12.5</td>
+<td>12</td>
+<td>14</td>
+</tr>
+<tr>
+<td><strong>Recommended shot</strong></td>
+<td>2 powder, 25 high</td>
+<td>6 powder, 72 high</td>
+<td>12 powder, 168 high</td>
+</tr>
+</tbody>
+</table></div>
+<p>Clouds are about 146 above sea level in a world of normal height, so an L usually bursts above them. When the burst is far away, the bang reaches you later: sound travels at 340 blocks per second.</p>
+<p>A shell launched without powder in the tube bursts at the opening, without damaging it.</p>
+</section><section id="en-stars"><h2>Stars</h2>
+<p>4 powder + 4 of the coloring make 32 stars.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Color</th>
+<th>Coloring</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gold</td>
+<td>iron oxide powder</td>
+</tr>
+<tr>
+<td>Red</td>
+<td>cinnabar powder</td>
+</tr>
+<tr>
+<td>Green</td>
+<td>crushed olivine</td>
+</tr>
+<tr>
+<td>Blue</td>
+<td>lapis lazuli powder</td>
+</tr>
+<tr>
+<td>White</td>
+<td>alum powder</td>
+</tr>
+<tr>
+<td>Purple</td>
+<td>2 cinnabar powder + 2 lapis lazuli powder</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Effects</strong>: put 16 stars of one color in the grid with one ingredient. A star has only one effect, and a new one replaces it.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Effect</th>
+<th>Ingredient</th>
+<th>In the sky</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crackle</td>
+<td>1 powdered flint</td>
+<td>crackles for a moment in mid-flight</td>
+</tr>
+<tr>
+<td>Crossette</td>
+<td>a knife, which wears a little</td>
+<td>splits into 3 or 4 pieces</td>
+</tr>
+<tr>
+<td>Strobe</td>
+<td>1 crushed quartz</td>
+<td>blinks</td>
+</tr>
+<tr>
+<td>Fish</td>
+<td>1 rendered fat</td>
+<td>wriggles away</td>
+</tr>
+<tr>
+<td>Color Change</td>
+<td>none: 8 stars on the left, 8 of another color on the right</td>
+<td>turns from the left color to the right one</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="en-shell"><h2>Building a shell</h2>
+<ol>
+<li>Right click a table with parchment to fold a half shell. It starts as an S. While it is empty, right click it with 5 more sheets to make it an M, then 5 more for an L.</li>
+<li>Right click the compartments with your stars. Clicking a star stacks the next one above it, and Ctrl + Shift + right click fills a whole line.</li>
+<li>Right click with powder to fill the center. This locks the stars.</li>
+<li>If you want a shell effect, right click with its ingredient.</li>
+<li>Right click a compartment without a star with an empty hand to close the shell.</li>
+</ol>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Half shell</th>
+<th>Parchment</th>
+<th>Star slots</th>
+<th>Ball guide</th>
+<th>Ring guide</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S</td>
+<td>5</td>
+<td>40</td>
+<td>32 stars</td>
+<td>12 stars</td>
+</tr>
+<tr>
+<td>M</td>
+<td>10</td>
+<td>96</td>
+<td>84 stars</td>
+<td>20 stars</td>
+</tr>
+<tr>
+<td>L</td>
+<td>15</td>
+<td>176</td>
+<td>152 stars</td>
+<td>28 stars</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Guides</strong>: Shift + right click the half shell to outline a ball or a ring in green.</p>
+<p><strong>Fixing a mistake</strong>: right click a star with an empty hand to take it back. If the stars are locked, click the center first to remove the powder, then the effect, then the small shell if there is one.</p>
+<p><strong>What you will see</strong>: each star makes 3 in the sky. The top edge of the half shell is the outline of the burst, seen from where you light the tube. The stars below it fill the front and the back.</p>
+<p><strong>Powder in the center</strong> sets the width of the burst:</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Powder</th>
+<th>S</th>
+<th>M</th>
+<th>L</th>
+<th>Extra risk in the tube</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>no burst</td>
+<td>no burst</td>
+<td>no burst</td>
+<td>none</td>
+</tr>
+<tr>
+<td>1</td>
+<td>13</td>
+<td>33</td>
+<td>67</td>
+<td>none</td>
+</tr>
+<tr>
+<td>2</td>
+<td>26</td>
+<td>65</td>
+<td>135</td>
+<td>none</td>
+</tr>
+<tr>
+<td>3</td>
+<td>39</td>
+<td>98</td>
+<td>200</td>
+<td>none</td>
+</tr>
+<tr>
+<td>4</td>
+<td>52</td>
+<td>130</td>
+<td>270</td>
+<td>25%</td>
+</tr>
+<tr>
+<td>5</td>
+<td>65</td>
+<td>163</td>
+<td>335</td>
+<td>50%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Without it, the shell burns on its way up in the colors of its stars.</p>
+<p><strong>Double ball</strong>: an M can hold a closed S shell in its center, and an L can hold an S or an M. Both burst at the same time, one inside the other, each with its own colors and effect.</p>
+<ul>
+<li>Right click the half shell with the small shell, before adding the powder. Only one per shell.</li>
+<li>With the same powder in both, the inner ball is half as wide as the big one. The powder in the small shell sets its width.</li>
+<li>Both need powder. Without powder in the small one, you will not see it.</li>
+<li>For the risk in the tube, only the shell with the most powder counts.</li>
+<li>An M that already holds an S can go into an L: that makes three balls.</li>
+</ul>
+</section><section id="en-effects"><h2>Shell effects and tails</h2>
+<p><strong>Effects</strong> go into the open half shell, one per shell. Each takes 1 ingredient.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Effect</th>
+<th>Ingredient</th>
+<th>In the sky</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chrysanthemum</td>
+<td>powdered charcoal</td>
+<td>long trails behind the stars</td>
+</tr>
+<tr>
+<td>Willow</td>
+<td>iron oxide powder</td>
+<td>stars that fall back with very long glowing trails</td>
+</tr>
+<tr>
+<td>Brocade</td>
+<td>crushed cassiterite</td>
+<td>long silver trails that fall quickly</td>
+</tr>
+<tr>
+<td>Flash</td>
+<td>powdered sulfur</td>
+<td>a white flash</td>
+</tr>
+<tr>
+<td>Salute</td>
+<td>crushed ilmenite</td>
+<td>a loud bang, white sparks and shaking ground</td>
+</tr>
+<tr>
+<td>Crackle</td>
+<td>powdered flint</td>
+<td>small golden bursts inside the ball</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tails</strong> go on a closed shell. Place it on the ground or on a table with Shift + right click, then right click it with 1 ingredient. A tail cannot be removed.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tail</th>
+<th>Ingredient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Colored</td>
+<td>a star of that color</td>
+</tr>
+<tr>
+<td>Embers</td>
+<td>powdered charcoal</td>
+</tr>
+<tr>
+<td>Crackle</td>
+<td>powdered flint</td>
+</tr>
+<tr>
+<td>Whistle</td>
+<td>a cattail</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="en-crate"><h2>Crate of shells</h2>
+<p>Only with the Carry On mod. Carry On 2 also needs CarryOnLib.</p>
+<ul>
+<li><strong>Recipe</strong>: 2 planks, 1 hoop, 2 planks / rope, empty, rope / 2 planks in each slot. One kind of wood.</li>
+<li><strong>Holds</strong>: 48 S, 8 M or 4 L, one size at a time. Right click with shells to add one, with an empty hand to take one. Hold Ctrl to move as many as possible.</li>
+<li><strong>Carrying</strong>: hold Shift + right click with empty hands. The shells stay inside.</li>
+</ul>
+</section><section id="en-several-tubes"><h2>Launching several tubes</h2>
+<p><strong>Synchro cord</strong>: all the tubes you tie launch at the same moment. 1 flax twine with 4 powder around it makes 4 cords.</p>
+<ul>
+<li>Right click a tube with the cord, then another one, up to 5 blocks apart. Do the same again to take the cord back.</li>
+<li>A tube can have several cords, and sizes can be mixed.</li>
+<li>Light any one of the tubes. The cord burns away.</li>
+</ul>
+<p><strong>Ground fuses</strong>: to light from a distance, or to launch one tube after another.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fuse</th>
+<th>Recipe, for 4</th>
+<th>Burns one block in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Slow</td>
+<td>1 powder above 1 flax twine</td>
+<td>5 seconds</td>
+</tr>
+<tr>
+<td>Fast</td>
+<td>1 flax twine between 2 powder</td>
+<td>1 second</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Lay the pieces side by side on solid ground. They connect on their own, branch, and go up or down one block.</li>
+<li>End the line in front of the notch of a tube. The tube then launches 5 seconds after the fire reaches it.</li>
+<li>To wait longer, right click a piece with more fuses of the same kind: up to 10 in one block, so 50 seconds for a slow one.</li>
+<li>A tube that you light also lights the fuse in front of its notch, so one line can go from tube to tube.</li>
+<li>Breaking a piece ahead of the fire stops it.</li>
+</ul>
+</section><section id="en-tilting"><h2>Tilting a tube</h2>
+<p>Aim at the tube with a wrench. Right click pushes it away from you, left click pulls it towards you, by 10° each time. 0° is straight up, 90° is lying on the ground.</p>
+<p>This is where the shell bursts with the recommended powder, on flat ground. The first number is the height above the ground, the second is the distance.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Angle</th>
+<th>S</th>
+<th>M</th>
+<th>L</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10°</td>
+<td>25 / 9</td>
+<td>71 / 24</td>
+<td>165 / 55</td>
+</tr>
+<tr>
+<td>20°</td>
+<td>23 / 17</td>
+<td>65 / 46</td>
+<td>151 / 108</td>
+</tr>
+<tr>
+<td>30°</td>
+<td>20 / 24</td>
+<td>55 / 68</td>
+<td>128 / 157</td>
+</tr>
+<tr>
+<td>40°</td>
+<td>15 / 31</td>
+<td>42 / 87</td>
+<td>97 / 202</td>
+</tr>
+<tr>
+<td>50°</td>
+<td>9 / 37</td>
+<td>25 / 103</td>
+<td>58 / 240</td>
+</tr>
+<tr>
+<td>60°</td>
+<td>3 / 41</td>
+<td>6 / 117</td>
+<td>14 / 271</td>
+</tr>
+<tr>
+<td>70°</td>
+<td>0 / 44</td>
+<td>0 / 124</td>
+<td>0 / 289</td>
+</tr>
+<tr>
+<td>80°</td>
+<td>0 / 43</td>
+<td>0 / 122</td>
+<td>0 / 283</td>
+</tr>
+<tr>
+<td>90°</td>
+<td>0 / 39</td>
+<td>0 / 111</td>
+<td>0 / 257</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>From 50°, the tube shoots straight ahead.</strong> A shell that touches the ground skips along it until its fuse runs out. Do not put a solid block right in front of the opening: the shell would stay in the tube and explode there.</p>
+<p><strong>Room needed beyond 30°:</strong></p>
+<ul>
+<li>S: two at most per block, side by side.</li>
+<li>M and L: they stick out over the block in front. For an L, that block must be free.</li>
+<li>When the tube lies down, its notch is at the back: a ground fuse has to come from there.</li>
+</ul>
+<p><strong>For a fan</strong>, put a straight tube in the middle, tilt the others more and more outwards, and tie them all with cord.</p>
+</section><section id="en-small-shells"><h2>Small shells in a big tube</h2>
+<p>An M tube holds up to 4 S shells. An L holds up to 16 S or 4 M. Do not mix sizes, but any colors and effects will do. Ctrl + right click loads as many as fit.</p>
+<p>Small shells launch together, spread out and burst within a second. <strong>They do not go as high as one big shell launched with the same powder:</strong></p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Load</th>
+<th>Average height</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S shells in an M tube</td>
+<td>40% lower</td>
+</tr>
+<tr>
+<td>S shells in an L tube</td>
+<td>55% lower</td>
+</tr>
+<tr>
+<td>M shells in an L tube</td>
+<td>35% lower</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="en-fountains"><h2>Star fountains</h2>
+<p>Put stars in a tube, without powder or shell, and light it. They burn one per second, starting with the last one you put in.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tube</th>
+<th>Stars</th>
+<th>Full tube lasts</th>
+<th>Height</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S</td>
+<td>16</td>
+<td>16 seconds</td>
+<td>10</td>
+</tr>
+<tr>
+<td>M</td>
+<td>32</td>
+<td>32 seconds</td>
+<td>16</td>
+</tr>
+<tr>
+<td>L</td>
+<td>75</td>
+<td>1 minute 15</td>
+<td>25</td>
+</tr>
+</tbody>
+</table></div>
+<p>You can mix colors and star effects. A fountain is never dangerous and does not scare animals.</p>
+</section><section id="en-sparklers"><h2>Sparklers</h2>
+<p>1 stick + 1 resin + 1 powdered charcoal make 1 sparkler. Light it like a torch, on a lit firepit or a placed torch.</p>
+<ul>
+<li>It burns for 90 seconds, in either hand. It pauses in your inventory, but not on the ground.</li>
+<li>Swimming puts it out. You can light it again.</li>
+<li>It lights tubes, fuses, shells on the ground and other planted sparklers, nothing else. It does not hurt or start fires.</li>
+</ul>
+<p><strong>Effects</strong>: 1 to 4 new sparklers with 1 ingredient, always used up. Crackle, Strobe and Fish take the same ingredients as the stars. For Color Change, use a red, green, blue, purple or white star: the sparks slowly turn from gold to that color.</p>
+<p><strong>On a pie or a loaf of bread</strong>: right click with a sparkler to plant it, like a birthday candle. A whole baked pie takes 9, a loaf takes 1.</p>
+<ul>
+<li>A torch, a firestarter or a lit sparkler lights them all at once.</li>
+<li>They burn as long as in the hand, then disappear.</li>
+<li>To take one back, right click it with an empty hand. To take the pie, click beside the sparklers.</li>
+<li>If you cut a slice, its sparklers and the middle one fall off. If you take the pie, they all fall off.</li>
+</ul>
+</section><section id="en-cannonball"><h2>Human cannonball</h2>
+<p>L tubes are hollow. Stand in the center of the opening to drop in, and jump to get out. This also works in a tilted tube, up to 40°. Nobody can load, cover or tilt the tube while you are inside.</p>
+<p>If you are in an L, or standing on a tube of any size, when it launches a shell, you take off with it. Animals too.</p>
+<ul>
+<li>You go up to half the height where the shell would have burst. The shell bursts at a quarter of it.</li>
+<li>The launch deals 0.75 damage per powder in the tube. The fall comes on top, and armor does not help with that one.</li>
+<li>With powder and no shell, you stay on the ground and take 1.5 damage per powder. 10 powder kill a player with the basic 15 health points and no armor.</li>
+</ul>
+</section><section id="en-by-hand"><h2>Lighting a shell by hand</h2>
+<p>Place a shell on the ground, then hold right click on it with a torch, a firestarter or a lit sparkler. <strong>It explodes after 5 seconds.</strong> The other shells in the same block go off right after.</p>
+<p><strong>It hurts within 7 blocks for an S, 11 for an M and 16 for an L.</strong> It can start fires, but breaks nothing. A wall of solid blocks protects you.</p>
+<ul>
+<li><strong>Picking it up does not put it out</strong>: it explodes in your hand. You can throw it.</li>
+<li>In your inventory, the fuse stops. It starts again as soon as you hold the shell.</li>
+<li>To put it out, throw it into water, or walk into water while holding it. It is then as good as new.</li>
+</ul>
+<p><strong>Hot potato</strong>: a launched shell that already bounced, off a wall, a ceiling or the ground, can be caught with a right click, empty hand. It explodes when it was going to since the launch, even in a bag or a chest, and nothing puts it out. With the recommended powder, an S bursts 1.8 seconds after the launch, an M 3 seconds, an L 4.7 seconds.</p>
+<p><strong>In water</strong>, a shell that explodes hurts nobody and starts no fire. It is the only way to get rid of a hot potato without damage.</p>
+</section><section id="en-accidents"><h2>Accidents</h2>
+<p>When a tube blows up, the shell bursts on the ground.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tube</th>
+<th>Blocks destroyed</th>
+<th>Fires</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S</td>
+<td>none, the tube is ruined</td>
+<td>2 or 3, within 2.5 blocks</td>
+</tr>
+<tr>
+<td>M</td>
+<td>none, the tube is ruined</td>
+<td>3 to 6, within 4 blocks</td>
+</tr>
+<tr>
+<td>L</td>
+<td>within 3 blocks, plus about 0.1 per powder</td>
+<td>12 to 24, within 8 blocks</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Injuries</strong>: within 4 blocks, plus 0.5 per powder, counting tube and shell. The closer, the worse. A wall of solid blocks protects you.</li>
+<li><strong>Nearby tubes</strong>: loaded ones can blow up in turn. Leave two empty blocks between tubes and the blast never reaches them. A fire still can.</li>
+<li><strong>Nearby shells</strong>, on the ground or in a crate, go off too, within 2 blocks of an S, 3 of an M and 4.5 of an L.</li>
+<li><strong>Small shells in a big tube</strong>: up to 5 are thrown out and burst within 16 blocks.</li>
+</ul>
+<p><strong>A flying shell that hits someone</strong>, player or animal, hurts them, pushes them back and bounces off. It does not explode on contact.</p>
+<ul>
+<li>The faster it goes, the more it hurts: 0.2 damage per block per second, 14 at most. Armor helps.</li>
+<li>Right out of the tube, with the recommended powder: about 5 for an S, 9 for an M, 13 for an L.</li>
+<li>Below 8 blocks per second, it no longer hurts.</li>
+<li>Whoever is in or on the tube at launch only takes the damage of the launch.</li>
+</ul>
+<p><strong>A launched shell that hits a block</strong> bounces off and bursts at its usual time, even if the block was placed after the launch. Less than 4 blocks above the ground, it is as dangerous as a shell lit by hand.</p>
+</section><section id="en-fire"><h2>Fire and bombs</h2>
+<p>What can go off without anyone lighting it:</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Next to...</th>
+<th>Loaded tube</th>
+<th>Ground fuse</th>
+<th>Shell on the ground or in a crate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Placed torch</td>
+<td>nothing</td>
+<td>nothing</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td>Lit firepit</td>
+<td>nothing</td>
+<td>nothing</td>
+<td>explodes, within 2 blocks</td>
+</tr>
+<tr>
+<td>Wildfire</td>
+<td>lights, if touching</td>
+<td>lights, if touching</td>
+<td>explodes, within 2 blocks</td>
+</tr>
+<tr>
+<td>Base game bomb going off</td>
+<td>explodes</td>
+<td>does not light</td>
+<td>explodes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Fire does not catch right away.</strong> Every second, a tube or a fuse has a 40% chance to light, and a shell a 20% chance to explode.</p>
+<p><strong>To stay safe:</strong></p>
+<ul>
+<li>A wall of solid blocks stops fire.</li>
+<li>A soaked tube does not light.</li>
+<li>A reinforced block resists base game bombs.</li>
+</ul>
+</section><section id="en-rain"><h2>Rain and parchment</h2>
+<p><strong>Cover your tubes with a blank parchment, or rain will soak them and they will not light.</strong></p>
+<ol>
+<li>Load the tube first: nothing goes in once it is covered.</li>
+<li>Right click it with the parchment.</li>
+<li>Light it as usual. The shot goes through the sheet, which is lost.</li>
+</ol>
+<p>To take the parchment back, right click with an empty hand.</p>
+<p><strong>Without parchment, in heavy rain:</strong></p>
+<ul>
+<li>The tube is soaked in 1.5 in-game hours, about 3 minutes.</li>
+<li>The wetter it is, the lower it shoots, down to half its height.</li>
+<li>A tilted tube takes in less water, and one lying down takes none.</li>
+<li>Once soaked, it has to dry for 1.5 in-game hours before you can light it. Its powder and shell are not lost.</li>
+</ul>
+<p><strong>Fuses and cords</strong> cannot be covered, and rain can put them out. In heavy rain, a 10-block line makes it to the end 2 times out of 10 with slow fuse, 7 times out of 10 with fast fuse. You can light it again where it stopped.</p>
+<p>Snow does nothing.</p>
+</section><section id="en-animals"><h2>Animals, soot and smoke</h2>
+<p><strong>Animals</strong></p>
+<ul>
+<li>Launches and bursts make them run for 8 seconds, wolves and bears included.</li>
+<li>Distance: 40 blocks for an S, 65 for an M, 100 for an L.</li>
+<li>Farm animals get used to it with each generation, and are no longer afraid at the tenth.</li>
+<li>Traders, monsters, fish and tamed elk do not react.</li>
+</ul>
+<p><strong>Soot</strong></p>
+<ul>
+<li>It blackens a tube in about 8 launches. It is only for looks.</li>
+<li>To wash it off, hold right click with a full watering can. Rain is not enough.</li>
+</ul>
+<p><strong>Smoke</strong></p>
+<ul>
+<li>In calm, dry weather, it stays for up to 27 seconds and builds up if you launch several shells in a row.</li>
+<li>In strong wind or heavy rain, it is gone in about 6 seconds.</li>
+</ul>
+</section><section id="en-servers"><h2>Creative mode and servers</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>For</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/fw give</code></td>
+<td>creative mode and administrators</td>
+<td>pick a shell from pictures, double balls included, and take it. Administrators can also launch it without a tube</td>
+</tr>
+<tr>
+<td><code>/fw edit</code></td>
+<td>administrators</td>
+<td>change every setting in game, without a restart</td>
+</tr>
+<tr>
+<td><code>/fw test</code></td>
+<td>administrators</td>
+<td>set off a simple firework in front of you</td>
+</tr>
+</tbody>
+</table></div>
+<p>Settings are saved in <code>ModConfig/fireworks.json</code>. The most useful ones for a server:</p>
+<ul>
+<li><strong>Injuries, fires, broken blocks</strong>: each can be turned off. Without injuries, there is no human cannonball either, and shells go through people.</li>
+<li><strong>Whitelist</strong>: only the listed players, administrators included, can light tubes, fuses, shells on the ground and sparklers, or catch a launched shell. Fires and bombs from other players no longer set anything off.</li>
+<li><strong>Wildfires and nearby explosions</strong>: each can be turned off, in the Advanced tab.</li>
+<li><strong>Tubes lying down</strong>: they can be used as weapons. Uncheck "Tubes leaning beyond 30°", in the Safety tab, to forbid them. Those already leaning further get back up.</li>
+<li><strong>Shells lit by hand</strong>: "Light a shell on the ground" turns this off, in the Advanced tab, on the "Fire and explosions" page. The fuse time is there too.</li>
+<li><strong>Particles</strong>: lower the total if the show is too heavy.</li>
+</ul>
+<p>Without any setting:</p>
+<ul>
+<li><strong>Claims</strong>: an accident burns and breaks nothing where the player who lit it cannot build. A fire outside a claim sets nothing off inside it. A shell thrown onto someone's land starts no fire there, unless everyone who held it can build there.</li>
+<li><strong>PvP off</strong>: a launch, a hit or an accident hurts no other player than the one who lit it. A shell passed from hand to hand no longer hurts any player. A shell set off by a nearby fire still hurts everyone.</li>
+<li><strong>Distance</strong>: a firework is not drawn beyond your view distance, you only hear it. Players more than 1600 blocks away receive nothing.</li>
+</ul></section></main></div>
+<footer><a href="https://mods.vintagestory.at/fireworks">Mod page</a></footer><a class="up" href="#en-menu">Menu</a></div><div class="lang" data-l="fr" lang="fr">
+<header id="fr-menu"><div class="hero"><h1>Fireworks</h1><p>Le wiki du mod Vintage Story</p><p class="v">Version 1.3.0, Vintage Story 1.22.8</p></div></header>
+<nav class="home" aria-label="Sujets"><p class="go">Choisis un sujet</p><div class="grid"><div class="g"><h2>Commencer</h2><ul><li><a href="#fr-first-launch"><b>Premier tir</b><span>5 étapes</span></a></li><li><a href="#fr-tubes"><b>Les tubes et la poudre</b><span>Recettes, poudre, hauteurs</span></a></li></ul></div><div class="g"><h2>Fabriquer</h2><ul><li><a href="#fr-stars"><b>Les étoiles</b><span>6 couleurs, 5 effets</span></a></li><li><a href="#fr-shell"><b>Fabriquer une bombe</b><span>Demi-coque, guides, double boule</span></a></li><li><a href="#fr-effects"><b>Effets de bombe et traînées</b><span>6 effets, 4 traînées</span></a></li><li><a href="#fr-crate"><b>La caisse à bombes</b><span>Avec Carry On</span></a></li></ul></div><div class="g"><h2>Tirer</h2><ul><li><a href="#fr-several-tubes"><b>Tirer plusieurs tubes</b><span>Ficelle de synchro et mèches</span></a></li><li><a href="#fr-tilting"><b>Pencher un tube</b><span>De tout droit à couché</span></a></li><li><a href="#fr-small-shells"><b>Petites bombes dans un gros tube</b><span>Jusqu'à 16 bombes d'un coup</span></a></li><li><a href="#fr-fountains"><b>Fontaines d'étoiles</b><span>Des étoiles sans poudre</span></a></li><li><a href="#fr-sparklers"><b>Bâtons à étincelles</b><span>Effets, tartes et pains</span></a></li></ul></div><div class="g"><h2>Jouer avec le danger</h2><ul><li><a href="#fr-cannonball"><b>Homme-canon</b><span>Entrer dedans, s'envoler</span></a></li><li><a href="#fr-by-hand"><b>Allumer une bombe à la main</b><span>5 secondes, patate chaude</span></a></li><li><a href="#fr-accidents"><b>Les accidents</b><span>Ce qui brûle, ce qui blesse</span></a></li><li><a href="#fr-fire"><b>Le feu et les explosions</b><span>Ce qui part tout seul</span></a></li></ul></div><div class="g"><h2>Monde et serveur</h2><ul><li><a href="#fr-rain"><b>La pluie et le parchemin</b><span>Garder ses tubes au sec</span></a></li><li><a href="#fr-animals"><b>Animaux, suie et fumée</b><span>Suie et fumée aussi</span></a></li><li><a href="#fr-servers"><b>Mode créatif et serveurs</b><span>Commandes et réglages</span></a></li></ul></div></div><p class="note">Spoilers : le jeu n'affiche rien de tout ça. Ce sont les valeurs par défaut du mod. Les distances sont en blocs.</p><p>Les tailles sont notées S (petite), M (moyenne) et L (grande). « Poudre » veut dire poudre explosive.</p></nav>
+<div class="wrap"><aside aria-label="Sujets"><p>Commencer</p><a href="#fr-first-launch">Premier tir</a><a href="#fr-tubes">Les tubes et la poudre</a><p>Fabriquer</p><a href="#fr-stars">Les étoiles</a><a href="#fr-shell">Fabriquer une bombe</a><a href="#fr-effects">Effets de bombe et traînées</a><a href="#fr-crate">La caisse à bombes</a><p>Tirer</p><a href="#fr-several-tubes">Tirer plusieurs tubes</a><a href="#fr-tilting">Pencher un tube</a><a href="#fr-small-shells">Petites bombes dans un gros tube</a><a href="#fr-fountains">Fontaines d'étoiles</a><a href="#fr-sparklers">Bâtons à étincelles</a><p>Jouer avec le danger</p><a href="#fr-cannonball">Homme-canon</a><a href="#fr-by-hand">Allumer une bombe à la main</a><a href="#fr-accidents">Les accidents</a><a href="#fr-fire">Le feu et les explosions</a><p>Monde et serveur</p><a href="#fr-rain">La pluie et le parchemin</a><a href="#fr-animals">Animaux, suie et fumée</a><a href="#fr-servers">Mode créatif et serveurs</a></aside><main><section id="fr-first-launch"><h2>Premier tir</h2>
+<ol>
+<li>Pose un tube S dehors, sur de la pierre ou de la terre nue. L'herbe peut prendre feu si ça tourne mal.</li>
+<li>Clic droit avec de la poudre, 2 fois.</li>
+<li>Clic droit avec une bombe S. Ensuite, on ne peut plus ajouter de poudre.</li>
+<li>Maintiens le clic droit sur le tube avec une torche, un allume-feu ou un bâton à étincelles allumé.</li>
+<li>Recule. Le tir part après 5 secondes.</li>
+</ol>
+<p>Pour vider un tube, clic droit à main nue : la bombe sort d'abord, puis la poudre. Casser le tube rend tout.</p>
+<p>Un bloc peut porter quatre tubes S, un par coin. Les tubes M et L prennent tout le bloc, et le L demande un bloc libre au-dessus.</p>
+</section><section id="fr-tubes"><h2>Les tubes et la poudre</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tube</th>
+<th>Planches</th>
+<th>Cerclages</th>
+<th>Plaques de métal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S</td>
+<td>6</td>
+<td>2</td>
+<td>aucune</td>
+</tr>
+<tr>
+<td>M</td>
+<td>12</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>L</td>
+<td>20</td>
+<td>4</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+<p>Les planches vont dans les colonnes de gauche et de droite, les cerclages dans celle du milieu. Les plaques vont dans la rangée du bas : au milieu pour le M, dans les deux coins pour le L. Il faut un seul bois et un seul métal. Le bois ne change que l'aspect.</p>
+<p><strong>Le métal des cerclages décide de la poudre sans danger.</strong> Chaque poudre au-delà ajoute 25 % de risque d'exploser au sol.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Poudre sans danger</th>
+<th>S</th>
+<th>M</th>
+<th>L</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Or, argent</td>
+<td>2</td>
+<td>5</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Bronzes</td>
+<td>3</td>
+<td>6</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Fer, fer météorique</td>
+<td>4</td>
+<td>7</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Acier</td>
+<td>5</td>
+<td>8</td>
+<td>16</td>
+</tr>
+<tr>
+<td><strong>Maximum accepté</strong></td>
+<td>7</td>
+<td>12</td>
+<td>20</td>
+</tr>
+<tr>
+<td><strong>Hauteur par poudre</strong></td>
+<td>12,5</td>
+<td>12</td>
+<td>14</td>
+</tr>
+<tr>
+<td><strong>Tir conseillé</strong></td>
+<td>2 poudres, 25 de haut</td>
+<td>6 poudres, 72 de haut</td>
+<td>12 poudres, 168 de haut</td>
+</tr>
+</tbody>
+</table></div>
+<p>Les nuages sont à environ 146 au-dessus de la mer dans un monde de hauteur normale : un L éclate donc le plus souvent au-dessus. Quand l'éclatement est loin, la détonation arrive après : le son va à 340 blocs par seconde.</p>
+<p>Une bombe allumée sans poudre dans le tube éclate à la bouche, sans l'abîmer.</p>
+</section><section id="fr-stars"><h2>Les étoiles</h2>
+<p>4 poudres + 4 du colorant donnent 32 étoiles.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Couleur</th>
+<th>Colorant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dorée</td>
+<td>poudre d'oxyde de fer</td>
+</tr>
+<tr>
+<td>Rouge</td>
+<td>poudre de cinabre</td>
+</tr>
+<tr>
+<td>Verte</td>
+<td>olivine concassée</td>
+</tr>
+<tr>
+<td>Bleue</td>
+<td>poudre de lapis-lazuli</td>
+</tr>
+<tr>
+<td>Blanche</td>
+<td>poudre d'alun</td>
+</tr>
+<tr>
+<td>Violette</td>
+<td>2 poudres de cinabre + 2 de lapis-lazuli</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Effets</strong> : mets 16 étoiles d'une même couleur sur la grille avec un ingrédient. Une étoile n'a qu'un effet, un nouveau le remplace.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Effet</th>
+<th>Ingrédient</th>
+<th>Dans le ciel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crépitement</td>
+<td>1 poudre de silex</td>
+<td>crépite un court moment en plein vol</td>
+</tr>
+<tr>
+<td>Crossette</td>
+<td>un couteau, qui s'use un peu</td>
+<td>se coupe en 3 ou 4 morceaux</td>
+</tr>
+<tr>
+<td>Clignotement</td>
+<td>1 quartz concassé</td>
+<td>clignote</td>
+</tr>
+<tr>
+<td>Poisson</td>
+<td>1 graisse raffinée</td>
+<td>part en frétillant</td>
+</tr>
+<tr>
+<td>Changement de couleur</td>
+<td>aucun : 8 étoiles à gauche, 8 d'une autre couleur à droite</td>
+<td>passe de la couleur de gauche à celle de droite</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="fr-shell"><h2>Fabriquer une bombe</h2>
+<ol>
+<li>Clic droit sur une table avec du parchemin pour plier une demi-coque. Elle commence en S. Tant qu'elle est vide, un clic droit dessus avec 5 feuilles de plus en fait une M, puis encore 5 une L.</li>
+<li>Clic droit sur les cases avec tes étoiles. Cliquer sur une étoile empile la suivante au-dessus, et Ctrl + Shift + clic droit remplit toute une ligne.</li>
+<li>Clic droit avec de la poudre pour remplir le centre. Les étoiles sont alors verrouillées.</li>
+<li>Pour un effet de bombe, clic droit avec son ingrédient.</li>
+<li>Clic droit à main nue sur une case sans étoile pour fermer la bombe.</li>
+</ol>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Demi-coque</th>
+<th>Parchemins</th>
+<th>Places d'étoiles</th>
+<th>Guide Boule</th>
+<th>Guide Anneau</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S</td>
+<td>5</td>
+<td>40</td>
+<td>32 étoiles</td>
+<td>12 étoiles</td>
+</tr>
+<tr>
+<td>M</td>
+<td>10</td>
+<td>96</td>
+<td>84 étoiles</td>
+<td>20 étoiles</td>
+</tr>
+<tr>
+<td>L</td>
+<td>15</td>
+<td>176</td>
+<td>152 étoiles</td>
+<td>28 étoiles</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Guides</strong> : Shift + clic droit sur la demi-coque pour entourer en vert une boule ou un anneau.</p>
+<p><strong>Corriger une erreur</strong> : clic droit à main nue sur une étoile pour la reprendre. Si les étoiles sont verrouillées, clique d'abord sur le centre pour retirer la poudre, puis l'effet, puis la petite bombe s'il y en a une.</p>
+<p><strong>Ce que tu verras</strong> : chaque étoile en donne 3 dans le ciel. Le bord du haut de la demi-coque est le contour de l'éclatement, vu de l'endroit où tu allumes le tube. Les étoiles du dessous remplissent l'avant et l'arrière.</p>
+<p><strong>La poudre au centre</strong> règle la largeur de l'éclatement :</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Poudre</th>
+<th>S</th>
+<th>M</th>
+<th>L</th>
+<th>Risque ajouté dans le tube</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>n'éclate pas</td>
+<td>n'éclate pas</td>
+<td>n'éclate pas</td>
+<td>aucun</td>
+</tr>
+<tr>
+<td>1</td>
+<td>13</td>
+<td>33</td>
+<td>67</td>
+<td>aucun</td>
+</tr>
+<tr>
+<td>2</td>
+<td>26</td>
+<td>65</td>
+<td>135</td>
+<td>aucun</td>
+</tr>
+<tr>
+<td>3</td>
+<td>39</td>
+<td>98</td>
+<td>200</td>
+<td>aucun</td>
+</tr>
+<tr>
+<td>4</td>
+<td>52</td>
+<td>130</td>
+<td>270</td>
+<td>25 %</td>
+</tr>
+<tr>
+<td>5</td>
+<td>65</td>
+<td>163</td>
+<td>335</td>
+<td>50 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sans poudre au centre, la bombe brûle en montant, aux couleurs de ses étoiles.</p>
+<p><strong>La double boule</strong> : une M peut contenir une S fermée en son centre, une L une S ou une M. Les deux éclatent en même temps, l'une dans l'autre, chacune avec ses couleurs et son effet.</p>
+<ul>
+<li>Clic droit sur la demi-coque avec la petite bombe, avant de mettre la poudre. Une seule par bombe.</li>
+<li>À poudre égale, la boule du milieu est deux fois moins large que la grande. C'est la poudre de la petite qui règle sa largeur.</li>
+<li>Il faut de la poudre dans les deux. Sans poudre dans la petite, on ne la voit pas.</li>
+<li>Pour le risque dans le tube, seule compte la bombe la plus chargée des deux.</li>
+<li>Une M qui contient déjà une S peut aller dans une L : cela fait trois boules.</li>
+</ul>
+</section><section id="fr-effects"><h2>Effets de bombe et traînées</h2>
+<p><strong>Les effets</strong> se mettent dans la demi-coque ouverte, un seul par bombe. Chacun demande 1 ingrédient.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Effet</th>
+<th>Ingrédient</th>
+<th>Dans le ciel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chrysanthème</td>
+<td>poudre de charbon</td>
+<td>de longues traînées derrière les étoiles</td>
+</tr>
+<tr>
+<td>Saule</td>
+<td>poudre d'oxyde de fer</td>
+<td>les étoiles retombent avec de très longues traînées lumineuses</td>
+</tr>
+<tr>
+<td>Brocart</td>
+<td>cassitérite concassée</td>
+<td>de longues traînées argentées qui retombent vite</td>
+</tr>
+<tr>
+<td>Éclair</td>
+<td>poudre de soufre</td>
+<td>un éclair blanc</td>
+</tr>
+<tr>
+<td>Salve</td>
+<td>ilménite concassée</td>
+<td>une grosse détonation, des étincelles blanches et le sol qui tremble</td>
+</tr>
+<tr>
+<td>Crépitement</td>
+<td>poudre de silex</td>
+<td>des mini-explosions dorées dans la boule</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Les traînées</strong> se mettent sur une bombe fermée. Pose-la au sol ou sur une table avec Shift + clic droit, puis clic droit dessus avec 1 ingrédient. Une traînée ne s'enlève plus.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Traînée</th>
+<th>Ingrédient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Colorée</td>
+<td>une étoile de cette couleur</td>
+</tr>
+<tr>
+<td>Braises</td>
+<td>poudre de charbon</td>
+</tr>
+<tr>
+<td>Crépitement</td>
+<td>poudre de silex</td>
+</tr>
+<tr>
+<td>Sifflet</td>
+<td>une quenouille</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="fr-crate"><h2>La caisse à bombes</h2>
+<p>Seulement avec le mod Carry On. Carry On 2 demande aussi CarryOnLib.</p>
+<ul>
+<li><strong>Recette</strong> : 2 planches, 1 cerclage, 2 planches / corde, vide, corde / 2 planches par case. Un seul bois.</li>
+<li><strong>Contenu</strong> : 48 S, 8 M ou 4 L, une seule taille à la fois. Clic droit avec des bombes pour en mettre une, à main nue pour en reprendre une. Avec Ctrl, autant que possible.</li>
+<li><strong>Transport</strong> : maintiens Shift + clic droit, mains vides. Les bombes restent dedans.</li>
+</ul>
+</section><section id="fr-several-tubes"><h2>Tirer plusieurs tubes</h2>
+<p><strong>La ficelle de synchro</strong> : tous les tubes reliés partent au même moment. 1 ficelle de lin entourée de 4 poudres donne 4 ficelles.</p>
+<ul>
+<li>Clic droit sur un tube avec la ficelle, puis sur un autre, à 5 blocs au plus. Refais la même chose pour la reprendre.</li>
+<li>Un tube peut avoir plusieurs ficelles, et on peut mélanger les tailles.</li>
+<li>Allume un seul des tubes. La ficelle brûle entièrement.</li>
+</ul>
+<p><strong>Les mèches au sol</strong> : pour allumer de loin, ou tirer les tubes l'un après l'autre.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Mèche</th>
+<th>Recette, pour 4</th>
+<th>Brûle un bloc en</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lente</td>
+<td>1 poudre au-dessus d'1 ficelle de lin</td>
+<td>5 secondes</td>
+</tr>
+<tr>
+<td>Rapide</td>
+<td>1 ficelle de lin entre 2 poudres</td>
+<td>1 seconde</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Pose les morceaux côte à côte sur un sol plein. Ils se rejoignent tout seuls, se séparent en branches, et montent ou descendent d'un bloc.</li>
+<li>Finis la ligne devant l'encoche d'un tube. Il part alors 5 secondes après l'arrivée du feu.</li>
+<li>Pour attendre plus longtemps, clic droit sur un morceau avec d'autres mèches de la même sorte : jusqu'à 10 par bloc, soit 50 secondes pour la lente.</li>
+<li>Un tube qu'on allume met aussi le feu à la mèche devant son encoche : une ligne peut donc aller de tube en tube.</li>
+<li>Casser un morceau devant le feu l'arrête.</li>
+</ul>
+</section><section id="fr-tilting"><h2>Pencher un tube</h2>
+<p>Vise le tube avec une clé. Le clic droit le pousse loin de toi, le clic gauche le ramène vers toi, de 10° à chaque fois. 0° est tout droit, 90° est couché par terre.</p>
+<p>Voici où la bombe éclate avec la poudre conseillée, sur un sol plat. Le premier nombre est la hauteur depuis le sol, le second la distance.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Angle</th>
+<th>S</th>
+<th>M</th>
+<th>L</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10°</td>
+<td>25 / 9</td>
+<td>71 / 24</td>
+<td>165 / 55</td>
+</tr>
+<tr>
+<td>20°</td>
+<td>23 / 17</td>
+<td>65 / 46</td>
+<td>151 / 108</td>
+</tr>
+<tr>
+<td>30°</td>
+<td>20 / 24</td>
+<td>55 / 68</td>
+<td>128 / 157</td>
+</tr>
+<tr>
+<td>40°</td>
+<td>15 / 31</td>
+<td>42 / 87</td>
+<td>97 / 202</td>
+</tr>
+<tr>
+<td>50°</td>
+<td>9 / 37</td>
+<td>25 / 103</td>
+<td>58 / 240</td>
+</tr>
+<tr>
+<td>60°</td>
+<td>3 / 41</td>
+<td>6 / 117</td>
+<td>14 / 271</td>
+</tr>
+<tr>
+<td>70°</td>
+<td>0 / 44</td>
+<td>0 / 124</td>
+<td>0 / 289</td>
+</tr>
+<tr>
+<td>80°</td>
+<td>0 / 43</td>
+<td>0 / 122</td>
+<td>0 / 283</td>
+</tr>
+<tr>
+<td>90°</td>
+<td>0 / 39</td>
+<td>0 / 111</td>
+<td>0 / 257</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>À partir de 50°, le tube tire devant lui.</strong> La bombe qui touche le sol ricoche jusqu'à la fin de sa mèche. Ne mets pas de bloc plein juste devant la bouche : la bombe resterait dans le tube et y exploserait.</p>
+<p><strong>La place qu'il faut au-delà de 30° :</strong></p>
+<ul>
+<li>S : deux au plus par bloc, côte à côte.</li>
+<li>M et L : ils dépassent sur le bloc de devant. Pour un L, ce bloc doit être libre.</li>
+<li>Couché, le tube a son encoche à l'arrière : la mèche au sol doit arriver par là.</li>
+</ul>
+<p><strong>Pour un éventail</strong>, mets un tube droit au milieu, penche les autres de plus en plus vers l'extérieur, et relie-les tous à la ficelle.</p>
+</section><section id="fr-small-shells"><h2>Petites bombes dans un gros tube</h2>
+<p>Un tube M contient jusqu'à 4 bombes S. Un L contient jusqu'à 16 S ou 4 M. Ne mélange pas les tailles, mais toutes les couleurs et tous les effets vont ensemble. Ctrl + clic droit en charge autant qu'il en rentre.</p>
+<p>Les petites bombes partent ensemble, s'écartent et éclatent en une seconde. <strong>Elles montent moins haut qu'une grosse bombe tirée avec la même poudre :</strong></p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Chargement</th>
+<th>Hauteur en moyenne</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bombes S dans un tube M</td>
+<td>40 % moins haut</td>
+</tr>
+<tr>
+<td>Bombes S dans un tube L</td>
+<td>55 % moins haut</td>
+</tr>
+<tr>
+<td>Bombes M dans un tube L</td>
+<td>35 % moins haut</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="fr-fountains"><h2>Fontaines d'étoiles</h2>
+<p>Mets des étoiles dans un tube, sans poudre ni bombe, et allume-le. Elles brûlent une par seconde, en commençant par la dernière posée.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tube</th>
+<th>Étoiles</th>
+<th>Durée, tube plein</th>
+<th>Hauteur</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S</td>
+<td>16</td>
+<td>16 secondes</td>
+<td>10</td>
+</tr>
+<tr>
+<td>M</td>
+<td>32</td>
+<td>32 secondes</td>
+<td>16</td>
+</tr>
+<tr>
+<td>L</td>
+<td>75</td>
+<td>1 minute 15</td>
+<td>25</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tu peux mélanger les couleurs et les effets d'étoile. Une fontaine n'est jamais dangereuse et ne fait pas fuir les animaux.</p>
+</section><section id="fr-sparklers"><h2>Bâtons à étincelles</h2>
+<p>1 bâton + 1 résine + 1 poudre de charbon donnent 1 bâton à étincelles. Il s'allume comme une torche, sur un foyer allumé ou une torche posée.</p>
+<ul>
+<li>Il brûle 90 secondes, dans l'une ou l'autre main. Il attend dans l'inventaire, mais pas par terre.</li>
+<li>Nager l'éteint. Tu peux le rallumer.</li>
+<li>Il allume les tubes, les mèches, les bombes posées au sol et les autres bâtons plantés, rien d'autre. Il ne blesse pas et ne met pas le feu.</li>
+</ul>
+<p><strong>Effets</strong> : 1 à 4 bâtons neufs avec 1 ingrédient, toujours consommé. Crépitement, Clignotement et Poisson prennent les mêmes ingrédients que les étoiles. Pour le Changement de couleur, utilise une étoile rouge, verte, bleue, violette ou blanche : les étincelles passent peu à peu du doré à cette couleur.</p>
+<p><strong>Sur une tarte ou un pain</strong> : clic droit avec un bâton pour le planter, comme une bougie d'anniversaire. Une tarte cuite entière en prend 9, un pain 1.</p>
+<ul>
+<li>Une torche, un allume-feu ou un bâton allumé les allume tous d'un coup.</li>
+<li>Ils brûlent aussi longtemps que dans la main, puis disparaissent.</li>
+<li>Pour en reprendre un, clic droit dessus à main nue. Pour prendre la tarte, clique à côté des bâtons.</li>
+<li>Si tu coupes une part, ses bâtons et celui du milieu tombent. Si tu prends la tarte, ils tombent tous.</li>
+</ul>
+</section><section id="fr-cannonball"><h2>Homme-canon</h2>
+<p>Les tubes L sont creux. Place-toi au centre de la bouche pour descendre, et saute pour ressortir. Ça marche aussi dans un tube penché, jusqu'à 40°. Personne ne peut charger, couvrir ou pencher le tube tant que tu es dedans.</p>
+<p>Si tu es dans un L, ou debout sur un tube de n'importe quelle taille, quand il tire une bombe, tu t'envoles avec elle. Les animaux aussi.</p>
+<ul>
+<li>Tu montes à la moitié de la hauteur où la bombe aurait éclaté. Elle, elle éclate au quart.</li>
+<li>Le départ fait 0,75 dégât par poudre dans le tube. La chute s'ajoute, et l'armure n'y change rien.</li>
+<li>Avec de la poudre sans bombe, tu restes au sol et tu prends 1,5 dégât par poudre. 10 poudres tuent un joueur qui a les 15 points de vie de base et pas d'armure.</li>
+</ul>
+</section><section id="fr-by-hand"><h2>Allumer une bombe à la main</h2>
+<p>Pose une bombe au sol, puis maintiens le clic droit dessus avec une torche, un allume-feu ou un bâton à étincelles allumé. <strong>Elle explose après 5 secondes.</strong> Les autres bombes du même bloc partent juste après.</p>
+<p><strong>Elle blesse jusqu'à 7 blocs pour une S, 11 pour une M et 16 pour une L.</strong> Elle peut mettre le feu, mais ne casse rien. Un mur de blocs pleins protège.</p>
+<ul>
+<li><strong>La reprendre ne l'éteint pas</strong> : elle explose dans ta main. Tu peux la jeter.</li>
+<li>Dans l'inventaire, la mèche s'arrête. Elle repart dès que tu reprends la bombe en main.</li>
+<li>Pour l'éteindre, jette-la dans l'eau, ou entre dans l'eau en la tenant. Elle est alors comme neuve.</li>
+</ul>
+<p><strong>La patate chaude</strong> : une bombe tirée qui a déjà rebondi, sur un mur, un plafond ou le sol, s'attrape d'un clic droit, main vide. Elle explose au moment prévu depuis le tir, même dans un sac ou un coffre, et rien ne l'éteint. Avec la poudre conseillée, une S éclate 1,8 seconde après le tir, une M 3 secondes, une L 4,7 secondes.</p>
+<p><strong>Dans l'eau</strong>, une bombe qui explose ne blesse personne et ne met pas le feu. C'est le seul moyen de se débarrasser d'une patate chaude sans dégâts.</p>
+</section><section id="fr-accidents"><h2>Les accidents</h2>
+<p>Quand un tube explose, la bombe éclate au sol.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tube</th>
+<th>Blocs détruits</th>
+<th>Départs de feu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S</td>
+<td>aucun, le tube est fichu</td>
+<td>2 ou 3, à 2,5 blocs au plus</td>
+</tr>
+<tr>
+<td>M</td>
+<td>aucun, le tube est fichu</td>
+<td>3 à 6, à 4 blocs au plus</td>
+</tr>
+<tr>
+<td>L</td>
+<td>jusqu'à 3 blocs, plus environ 0,1 par poudre</td>
+<td>12 à 24, à 8 blocs au plus</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Blessures</strong> : jusqu'à 4 blocs, plus 0,5 par poudre, tube et bombe compris. Plus on est près, plus c'est grave. Un mur de blocs pleins protège.</li>
+<li><strong>Tubes voisins</strong> : ceux qui sont chargés peuvent exploser à leur tour. Avec deux blocs vides entre les tubes, l'explosion ne les atteint jamais. Un feu, si.</li>
+<li><strong>Bombes voisines</strong>, au sol ou en caisse : elles partent aussi, jusqu'à 2 blocs d'un S, 3 d'un M et 4,5 d'un L.</li>
+<li><strong>Petites bombes dans un gros tube</strong> : jusqu'à 5 sont éjectées et éclatent à 16 blocs au plus.</li>
+</ul>
+<p><strong>Une bombe en vol qui touche quelqu'un</strong>, joueur ou animal, le blesse, le repousse et rebondit. Elle n'explose pas au contact.</p>
+<ul>
+<li>Plus elle va vite, plus elle fait mal : 0,2 dégât par bloc par seconde, 14 au plus. L'armure protège.</li>
+<li>À la sortie du tube, avec la poudre conseillée : environ 5 pour une S, 9 pour une M, 13 pour une L.</li>
+<li>Sous 8 blocs par seconde, elle ne blesse plus.</li>
+<li>Celui qui est dans le tube ou dessus au départ ne prend que les dégâts du tir.</li>
+</ul>
+<p><strong>Une bombe tirée qui touche un bloc</strong> rebondit et éclate au moment prévu, même si le bloc a été posé après le tir. À moins de 4 blocs du sol, elle est aussi dangereuse qu'une bombe allumée à la main.</p>
+</section><section id="fr-fire"><h2>Le feu et les explosions</h2>
+<p>Ce qui peut partir sans que personne ne l'allume :</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>À côté de...</th>
+<th>Tube chargé</th>
+<th>Mèche au sol</th>
+<th>Bombe posée ou en caisse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Torche posée</td>
+<td>rien</td>
+<td>rien</td>
+<td>rien</td>
+</tr>
+<tr>
+<td>Foyer allumé</td>
+<td>rien</td>
+<td>rien</td>
+<td>explose, à 2 blocs ou moins</td>
+</tr>
+<tr>
+<td>Incendie</td>
+<td>s'allume, s'il le touche</td>
+<td>s'allume, s'il la touche</td>
+<td>explose, à 2 blocs ou moins</td>
+</tr>
+<tr>
+<td>Bombe du jeu qui explose</td>
+<td>explose</td>
+<td>ne s'allume pas</td>
+<td>explose</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Le feu ne prend pas tout de suite.</strong> À chaque seconde, un tube ou une mèche a 40 % de chance de s'allumer, et une bombe 20 % d'exploser.</p>
+<p><strong>Pour te protéger :</strong></p>
+<ul>
+<li>Un mur de blocs pleins arrête le feu.</li>
+<li>Un tube trempé ne s'allume pas.</li>
+<li>Un bloc renforcé résiste aux bombes du jeu.</li>
+</ul>
+</section><section id="fr-rain"><h2>La pluie et le parchemin</h2>
+<p><strong>Couvre tes tubes avec un parchemin vierge, sinon la pluie les trempe et ils ne s'allument plus.</strong></p>
+<ol>
+<li>Charge le tube d'abord : une fois couvert, on ne peut plus rien y mettre.</li>
+<li>Clic droit dessus avec le parchemin.</li>
+<li>Allume-le comme d'habitude. Le tir traverse la feuille, qui est perdue.</li>
+</ol>
+<p>Pour reprendre le parchemin, clic droit à main nue.</p>
+<p><strong>Sans parchemin, sous une forte pluie :</strong></p>
+<ul>
+<li>Le tube est trempé en 1 h 30 du jeu, environ 3 minutes.</li>
+<li>Plus il est mouillé, moins il tire haut, jusqu'à la moitié.</li>
+<li>Un tube penché prend moins l'eau, et un tube couché pas du tout.</li>
+<li>Une fois trempé, il doit sécher 1 h 30 du jeu avant de pouvoir être allumé. Sa poudre et sa bombe ne sont pas perdues.</li>
+</ul>
+<p><strong>Mèches et ficelles</strong> : elles ne se couvrent pas, et la pluie peut les éteindre. Sous une forte pluie, une ligne de 10 blocs va au bout 2 fois sur 10 en mèche lente, 7 fois sur 10 en rapide. On peut la rallumer là où elle s'est arrêtée.</p>
+<p>La neige ne fait rien.</p>
+</section><section id="fr-animals"><h2>Animaux, suie et fumée</h2>
+<p><strong>Animaux</strong></p>
+<ul>
+<li>Les tirs et les éclatements les font fuir pendant 8 secondes, loups et ours compris.</li>
+<li>Distance : 40 blocs pour un S, 65 pour un M, 100 pour un L.</li>
+<li>Les bêtes d'élevage s'habituent à chaque génération, et n'ont plus peur à la dixième.</li>
+<li>Les marchands, les monstres, les poissons et les élans apprivoisés ne réagissent pas.</li>
+</ul>
+<p><strong>Suie</strong></p>
+<ul>
+<li>Elle noircit un tube en 8 tirs environ. C'est seulement pour l'aspect.</li>
+<li>Pour le laver, maintiens le clic droit avec un arrosoir plein. La pluie ne suffit pas.</li>
+</ul>
+<p><strong>Fumée</strong></p>
+<ul>
+<li>Par temps calme et sec, elle reste jusqu'à 27 secondes et s'accumule si tu tires plusieurs bombes de suite.</li>
+<li>Par vent fort ou sous une forte pluie, elle part en 6 secondes environ.</li>
+</ul>
+</section><section id="fr-servers"><h2>Mode créatif et serveurs</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Commande</th>
+<th>Pour qui</th>
+<th>Ce qu'elle fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/fw give</code></td>
+<td>mode créatif et administrateurs</td>
+<td>choisir une bombe en images, double boule comprise, et la prendre. Les administrateurs peuvent aussi la tirer sans tube</td>
+</tr>
+<tr>
+<td><code>/fw edit</code></td>
+<td>administrateurs</td>
+<td>changer tous les réglages en jeu, sans redémarrer</td>
+</tr>
+<tr>
+<td><code>/fw test</code></td>
+<td>administrateurs</td>
+<td>faire éclater un feu simple devant soi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Les réglages sont enregistrés dans <code>ModConfig/fireworks.json</code>. Les plus utiles pour un serveur :</p>
+<ul>
+<li><strong>Blessures, incendies, blocs détruits</strong> : chacun se coupe à part. Sans blessures, il n'y a pas non plus d'homme-canon, et les bombes passent à travers les gens.</li>
+<li><strong>Liste blanche</strong> : seuls les joueurs de la liste, administrateurs compris, peuvent allumer les tubes, les mèches, les bombes posées et les bâtons à étincelles, ou attraper une bombe tirée. Les feux et les bombes des autres ne font plus rien partir.</li>
+<li><strong>Incendies et explosions voisines</strong> : chacun se coupe à part, dans l'onglet Avancé.</li>
+<li><strong>Tubes couchés</strong> : ils peuvent servir d'arme. Décoche « Tubes penchés à plus de 30° », onglet Sécurité, pour les interdire. Ceux qui sont déjà plus penchés se remettent droits.</li>
+<li><strong>Bombes allumées à la main</strong> : « Allumer une bombe posée » les coupe, dans l'onglet Avancé, page « Feu et explosions ». La durée de la mèche s'y règle aussi.</li>
+<li><strong>Particules</strong> : baisse le total si le spectacle rame.</li>
+</ul>
+<p>Sans rien régler :</p>
+<ul>
+<li><strong>Terrains protégés</strong> : un accident ne brûle et ne casse rien là où celui qui a allumé ne peut pas construire. Un feu fait dehors ne fait rien partir dedans. Une bombe jetée chez quelqu'un n'y met pas le feu, sauf si tous ceux qui l'ont eue en main peuvent y construire.</li>
+<li><strong>Sans combat entre joueurs</strong> : un tir, un choc ou un accident ne blesse pas d'autre joueur que celui qui l'a allumé. Une bombe passée de main en main ne blesse plus aucun joueur. Une bombe partie à cause d'un feu voisin blesse quand même tout le monde.</li>
+<li><strong>Distance</strong> : au-delà de ta distance d'affichage, le feu d'artifice n'est pas dessiné, on l'entend seulement. Les joueurs à plus de 1600 blocs ne reçoivent rien.</li>
+</ul></section></main></div>
+<footer><a href="https://mods.vintagestory.at/fireworks">Page du mod</a></footer><a class="up" href="#fr-menu">Menu</a></div><script>{const R=document.documentElement,bs=[...document.querySelectorAll('.sw button')];
+const set=l=>{R.dataset.lang=R.lang=l;bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.to===l));try{localStorage.setItem('lang',l)}catch{}};
+const go=()=>{const m=/^#(en|fr)-/.exec(location.hash);if(!m)return false;set(m[1]);document.getElementById(location.hash.slice(1))?.scrollIntoView();return true};
+let first=/^fr/i.test(navigator.language)?'fr':'en';try{first=localStorage.getItem('lang')||first}catch{}
+if(!go())set(first==='fr'?'fr':'en');addEventListener('hashchange',go);
+let now='menu';const seen=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){now=e.target.id.slice(3);document.querySelectorAll('aside a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}},{rootMargin:'-15% 0px -75% 0px'});
+document.querySelectorAll('section,header').forEach(s=>seen.observe(s));
+const low=()=>document.body.classList.toggle('low',scrollY>innerHeight*.9);addEventListener('scroll',low,{passive:true});low();
+bs.forEach(b=>b.onclick=()=>{const l=b.dataset.to;set(l);document.getElementById(l+'-'+now)?.scrollIntoView({behavior:'instant'})});}</script></body></html>
