@@ -1,33 +1,38 @@
-<!DOCTYPE html><html lang="en" data-lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Fireworks wiki</title>
-<meta name="description" content="Wiki of Fireworks, a Vintage Story mod, in English and French: recipes, tubes, shells, effects, accidents and server settings."><meta property="og:title" content="Fireworks wiki"><meta property="og:description" content="Wiki of the Vintage Story mod, in English and French.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=MedievalSharp&family=Source+Sans+3:wght@400;600&display=swap"><style>
-:root{color-scheme:dark;--bg:#130b07;--up:#20130c;--line:#4a3323;--ink:#f4ebdc;--dim:#c4b29b;--hot:#f6de58}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
-a{color:var(--hot)}a:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
-h1,h2{font-family:MedievalSharp,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
-html[data-lang=en] [data-l=fr],html[data-lang=fr] [data-l=en]{display:none}
-.sw{position:absolute;z-index:3;top:14px;right:16px;display:flex;gap:6px}
-.sw button{font:600 16px "Source Sans 3",system-ui,sans-serif;min-height:44px;padding:0 14px;border:1px solid #8a7358;border-radius:4px;background:#130b07cc;color:var(--ink);cursor:pointer}.sw button[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:#130b07}
-header{background:linear-gradient(#130b0700 55%,#130b07),url(hero.jpg) 62% 5%/cover;min-height:min(56vw,480px);display:flex;align-items:center;padding:70px 20px 40px}
-.hero{width:100%;max-width:1200px;margin:0 auto}.hero h1{font-size:clamp(48px,8vw,92px)}.hero p{margin:8px 0 0;font-size:20px;text-shadow:0 1px 6px #000}.hero .v{font-size:16px;color:var(--dim)}
-.home{max-width:1240px;margin:0 auto;padding:10px 20px 50px}.go{font:400 28px MedievalSharp,Georgia,serif;margin:0 0 16px}
-.grid{columns:3 300px;column-gap:28px}.g{break-inside:avoid;margin:0 0 26px}.g h2{font-size:21px;color:var(--hot);margin:0 0 8px}
-.g ul{list-style:none;margin:0;padding:0}.g li a{display:block;padding:10px 14px;margin:0 0 6px;background:var(--up);border-radius:4px;color:var(--ink);text-decoration:none}.g li a:hover{background:#3a2416}.g b{display:block;font-weight:600}.g span{color:var(--dim);font-size:15px}
-.note{color:var(--dim);max-width:70ch;margin:0}.wrap{max-width:1240px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:minmax(0,1fr);gap:48px}
-aside{display:none}section{padding:34px 0 26px;border-top:1px solid var(--line)}section>h2{font-size:34px;margin:0 0 14px}
-section p,section ul,section ol{max-width:70ch;margin:0 0 14px}section li{margin:0 0 6px}section strong{color:#fff}ul,ol{padding-left:22px}
-.scroll{overflow-x:auto;margin:0 0 18px}table{border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--hot);font-weight:600}td+td,th+th{padding-left:10px}
-code{background:var(--up);padding:1px 6px;border-radius:3px;font-size:.92em;overflow-wrap:anywhere}
-footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed;right:16px;bottom:16px;z-index:2;background:var(--hot);color:#130b07;font-weight:600;text-decoration:none;padding:11px 18px;border-radius:4px;box-shadow:0 2px 14px #000a}body:not(.low) .up{visibility:hidden}
-@media(min-width:980px){.wrap{grid-template-columns:230px minmax(0,1fr)}aside{display:block;position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:34px 0;font-size:16px}aside p{margin:14px 0 2px;color:var(--dim);font-size:14px}aside a{display:block;padding:3px 10px;color:var(--ink);text-decoration:none;border-radius:3px}aside a:hover{background:var(--up)}aside a.on{background:var(--hot);color:#130b07}}
-@media(max-width:600px){table{font-size:15px}header{min-height:420px;align-items:flex-end;padding-bottom:26px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style></head><body>
-<div class="sw" role="group" aria-label="Language"><button data-to="en">English</button><button data-to="fr">Français</button></div>
-<div class="lang" data-l="en" lang="en">
-<header id="en-menu"><div class="hero"><h1>Fireworks</h1><p>Wiki of the Vintage Story mod</p><p class="v">Version 1.3.0, Vintage Story 1.22.8</p></div></header>
-<nav class="home" aria-label="Topics"><p class="go">Choose a topic</p><div class="grid"><div class="g"><h2>Start</h2><ul><li><a href="#en-first-launch"><b>Your first launch</b><span>5 steps</span></a></li><li><a href="#en-tubes"><b>Tubes and powder</b><span>Recipes, safe powder, heights</span></a></li></ul></div><div class="g"><h2>Make shells</h2><ul><li><a href="#en-stars"><b>Stars</b><span>6 colors, 5 effects</span></a></li><li><a href="#en-shell"><b>Building a shell</b><span>Half shell, guides, double ball</span></a></li><li><a href="#en-effects"><b>Shell effects and tails</b><span>6 effects, 4 tails</span></a></li><li><a href="#en-crate"><b>Crate of shells</b><span>With Carry On</span></a></li></ul></div><div class="g"><h2>Launch</h2><ul><li><a href="#en-several-tubes"><b>Launching several tubes</b><span>Synchro cord and ground fuses</span></a></li><li><a href="#en-tilting"><b>Tilting a tube</b><span>From straight up to flat</span></a></li><li><a href="#en-small-shells"><b>Small shells in a big tube</b><span>Up to 16 shells at once</span></a></li><li><a href="#en-fountains"><b>Star fountains</b><span>Stars without powder</span></a></li><li><a href="#en-sparklers"><b>Sparklers</b><span>Effects, pies and bread</span></a></li></ul></div><div class="g"><h2>Play with danger</h2><ul><li><a href="#en-cannonball"><b>Human cannonball</b><span>Climb in, take off</span></a></li><li><a href="#en-by-hand"><b>Lighting a shell by hand</b><span>5 seconds, hot potato</span></a></li><li><a href="#en-accidents"><b>Accidents</b><span>What burns, what hurts</span></a></li><li><a href="#en-fire"><b>Fire and bombs</b><span>What can go off by itself</span></a></li></ul></div><div class="g"><h2>World and server</h2><ul><li><a href="#en-rain"><b>Rain and parchment</b><span>Keep your tubes dry</span></a></li><li><a href="#en-animals"><b>Animals, soot and smoke</b><span>Also soot and smoke</span></a></li><li><a href="#en-servers"><b>Creative mode and servers</b><span>Commands and settings</span></a></li></ul></div></div><p class="note">Spoilers: the game does not show any of this. Values are the defaults of the mod. Distances are in blocks.</p><p>Sizes are written S (small), M (medium) and L (large). "Powder" means blasting powder.</p></nav>
-<div class="wrap"><aside aria-label="Topics"><p>Start</p><a href="#en-first-launch">Your first launch</a><a href="#en-tubes">Tubes and powder</a><p>Make shells</p><a href="#en-stars">Stars</a><a href="#en-shell">Building a shell</a><a href="#en-effects">Shell effects and tails</a><a href="#en-crate">Crate of shells</a><p>Launch</p><a href="#en-several-tubes">Launching several tubes</a><a href="#en-tilting">Tilting a tube</a><a href="#en-small-shells">Small shells in a big tube</a><a href="#en-fountains">Star fountains</a><a href="#en-sparklers">Sparklers</a><p>Play with danger</p><a href="#en-cannonball">Human cannonball</a><a href="#en-by-hand">Lighting a shell by hand</a><a href="#en-accidents">Accidents</a><a href="#en-fire">Fire and bombs</a><p>World and server</p><a href="#en-rain">Rain and parchment</a><a href="#en-animals">Animals, soot and smoke</a><a href="#en-servers">Creative mode and servers</a></aside><main><section id="en-first-launch"><h2>Your first launch</h2>
+<!DOCTYPE html><html lang="en" data-lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Fireworks Wiki</title>
+<link rel="icon" href="icon.png"><meta name="description" content="Wiki of Fireworks, a mod for Vintage Story, in English and French: recipes, tubes, shells, effects, accidents and server settings."><meta property="og:title" content="Fireworks Wiki"><meta property="og:description" content="Wiki of Fireworks, a mod for Vintage Story, in English and French: recipes, tubes, shells, effects, accidents and server settings."><style>
+:root{color-scheme:light;--serif:"Linux Libertine","Times New Roman","Liberation Serif",Times,serif}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:74px}
+body{margin:0;background:#1a100a url(hero.jpg) 50% 0/cover fixed;color:#000;font:16px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+a{color:#36c;text-decoration:none}a:hover{text-decoration:underline}:focus-visible{outline:2px solid #36c;outline-offset:2px}
+html[data-lang=en] [data-l=fr],html[data-lang=fr] [data-l=en]{display:none!important}
+.top{position:sticky;top:0;z-index:5;background:#607038;border-bottom:6px solid #966a2c;height:58px}.top>div{max-width:1500px;margin:auto;display:flex;align-items:center;gap:22px;padding:0 24px;height:52px}
+.wm{font:small-caps 25px/1 var(--serif);color:#fff;flex:none;width:206px}.wm:hover{text-decoration:none}
+.se{position:relative;flex:1;max-width:890px}.se input{width:100%;height:38px;border:1px solid #c8ccd1;background:#fff;color:#000;font:16px Helvetica,Arial,sans-serif;padding:0 34px}
+.res{position:absolute;top:100%;left:0;right:0;background:#fff;border:1px solid #a2a9b1;box-shadow:0 3px 8px #0005;max-height:70vh;overflow:auto}.res a,.res p{display:block;margin:0;padding:8px 14px;color:#000}.res a b{color:#36c}.res a:hover,.res a:focus{background:#eaf3ff;text-decoration:none}.res span{display:block;font-size:14px;color:#444}
+.sw{display:flex;gap:4px}.sw button{font:16px var(--serif);background:none;border:0;border-bottom:2px solid transparent;color:#fff;min-height:44px;padding:0 9px;cursor:pointer}.sw button[aria-pressed=true]{border-color:#fff}.sw button:focus-visible{outline-color:#fff}
+.lay{max-width:1500px;margin:auto;padding:20px 24px 30px;display:grid;grid-template-columns:186px minmax(0,1fr);gap:0 40px;align-items:start}
+.logo{display:block;text-align:center;padding:18px 0 38px}.logo img{width:108px;height:108px;image-rendering:pixelated;vertical-align:top}
+.sb{background:#f7e9c9;padding:8px;margin:0 0 20px}.sb h3{font:16px/1.4 Helvetica,Arial,sans-serif;margin:0 0 8px;padding:2px 0;border-bottom:2px solid #b0562a}.sb a{display:block;line-height:1.2;padding:3px 0 4px}.sb a+h3{margin-top:8px}.sb a[aria-current]{color:#000;font-weight:700}
+main{background:#fff0d2;padding:24px 25px 30px;min-height:70vh}h1,h2{font-family:var(--serif);font-weight:400;line-height:1.2}
+h1{font-size:33px;margin:0 0 12px;border-bottom:4px solid #92a65a}article h2{font-size:29px;margin:28px 0 10px;border-bottom:2px solid #c2c8d6}
+.js article{display:none}.js article.now{display:block}p{margin:8px 0}ul,ol{margin:6px 0 8px;padding-left:26px}li{margin:0 0 2px}
+.tabs{display:flex;justify-content:space-between;margin:0 0 14px}.tabs a{display:inline-block;padding:8px 2px 4px;margin-right:18px}.tabs span+span a{margin:0}.tabs .on{color:#000;border-bottom:3px solid #92a65a}
+.langs{display:flex;background:#fff9ee;border-bottom:1px solid #a2b0c0}.langs>*{padding:7px 10px}.langs>b{background:#fff}.langs span>*{margin-right:14px}
+.ver{margin:8px 0;padding:8px 24px;background:#ededed;border:1px solid #7ba7ec;border-left-width:4px;border-radius:3px;font-size:14px;max-width:1000px}
+.disc{background:#c9b393;border:1px solid #888;border-radius:4px;padding:8px 18px;margin:8px 0 16px}.disc p{font-size:14px;margin:2px 0}
+.wel{border:2px solid #222;background:#efe1ca;padding:12px 18px;display:flow-root;margin:0 0 16px}.wi{display:block;width:100%;max-width:460px;height:auto;margin:14px 0 4px;border:1px solid #444}.box{border:2px solid #222;background:#efe1ca}.box h2{background:#5a4128;color:#efdcc0;font:700 16px/1.5 Helvetica,Arial,sans-serif;text-align:center;margin:0;padding:4px;border:0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(178px,1fr))}.cols h3{background:#c9b393;font-size:16px;text-align:center;margin:0;padding:4px}.cols ul{padding:6px 10px 12px 28px}.cols li{margin:0 0 5px}
+.toc{display:table;min-width:300px;max-width:100%;background:#fff9ee;border:1px solid #eae3d5;padding:18px 28px;margin:14px 0}.toc div{display:flex;justify-content:space-between;gap:30px;border-bottom:2px solid #c2c8d6}.toc button{font:16px Helvetica,Arial,sans-serif;border:0;background:none;color:#36c;cursor:pointer;padding:4px}.toc span{padding:4px 0}.toc ol{list-style:none;padding:0;margin:12px 0 0;counter-reset:a}.toc li{counter-increment:a}.toc li::before{content:counter(a);color:#444;margin-right:8px}.toc.off ol{display:none}
+.scroll{overflow-x:auto;margin:10px 0 14px}.wt{border-collapse:separate;border-spacing:0;border:1px solid #444;border-radius:4px;overflow:hidden;font-size:15px}.wt th,.wt td{border:1px solid #777;border-width:0 1px 1px 0;padding:6px 12px;text-align:left;vertical-align:top}.wt th:last-child,.wt td:last-child{border-right:0}.wt tr:last-child td{border-bottom:0}.wt th{text-align:center;background:#f7e4bf}
+.recs{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 16px}.rec td{vertical-align:middle;text-align:center}.gc{background:#4b3a29;padding:10px!important}.gr{display:grid;grid-template-columns:repeat(3,62px);gap:5px}.gc i{position:relative;display:grid;place-items:center;height:62px;background:#f3d3b3;border:2px solid #241a10;font:13px/1.1 Helvetica,Arial,sans-serif;color:#000;overflow-wrap:anywhere;padding:2px;text-align:center}.gc sub{position:absolute;right:3px;bottom:1px;font-weight:700;font-size:14px;line-height:1}.gc .out{height:auto;padding:7px;margin-top:10px;font-weight:700;font-size:14px}
+figure{float:right;clear:right;width:320px;max-width:100%;margin:6px 0 14px 20px;background:#f8f9fa;border:1px solid #c8ccd1;padding:3px;font-size:14px}figure img{width:100%;height:auto;display:block}figcaption{padding:4px}
+.ib{float:right;width:250px;margin:2px 0 8px 20px;border-collapse:separate;border-spacing:0;border:1px solid #444;border-radius:5px;overflow:hidden;font-size:14px;background:#fff0d2}.ib th{background:#000;color:#fff;padding:4px}.ib td{border-top:1px solid #444;padding:3px 5px}.ib td+td{border-left:1px solid #444}.ib .im{background:#d3a98f;text-align:center;padding:10px}.ib img{image-rendering:pixelated;vertical-align:top}
+.clear{clear:both}.nb{width:92%;margin:44px auto 0;border:3px solid #2c2118;outline:4px solid #dcc9ad;outline-offset:-7px;border-spacing:2px;background:#dcc9ad;padding:5px;border-radius:3px;font-size:15px}.nb th{background:#5e4a3a;color:#efdcc0;padding:3px 8px;width:120px}.nb tr:first-child th{background:#463222;font-size:17px;padding:8px}.nb td{background:#e3d2b8;padding:3px 8px}.nb tr:nth-child(odd) td{background:#cfbda3}
+code{background:#f8f9fa;border:1px solid #dcdcdc;border-radius:2px;padding:1px 4px;font:14px ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+footer{background:#3b3d40;color:#e8e8e8;padding:18px 24px;font-size:14px}footer p{max-width:1452px;margin:0 auto}
+@media(max-width:850px){html{scroll-padding-top:112px}.top{height:auto}.top>div{flex-wrap:wrap;height:auto;gap:0 10px;padding:4px 12px 8px}.wm{width:auto;flex:1}.se{order:3;flex:1 0 100%}.lay{display:flex;flex-direction:column;align-items:stretch;padding:10px 0 0}.side{order:2;padding:16px 12px}.logo{display:none}main{padding:16px 14px 24px}.ib,figure{float:none;margin:8px 0 12px;width:100%}.nb{width:100%}.nb,.nb tbody,.nb tr,.nb th,.nb td{display:block;width:auto}.wt{font-size:14px}.wt th,.wt td{padding:5px 8px}.gr{grid-template-columns:repeat(3,56px)}.gc i{height:56px;font-size:11px;padding:0}}</style></head><body>
+<header class="top"><div><a class="wm" data-l="en" lang="en" href="#en-menu">Fireworks Wiki</a><a class="wm" data-l="fr" lang="fr" href="#fr-menu">Wiki Fireworks</a><div class="se" role="search"><input id="q" type="search" autocomplete="off" placeholder="Search the Fireworks Wiki" aria-label="Search the Fireworks Wiki"><div id="res" class="res" hidden></div></div><div class="sw" role="group" aria-label="Language"><button data-to="en">English</button><button data-to="fr">Français</button></div></div></header>
+<div class="lay"><aside class="side"><a class="logo" href="#en-menu" data-l="en"><img src="icon.png" alt="Main Page"></a><a class="logo" href="#fr-menu" data-l="fr"><img src="icon.png" alt="Accueil"></a><div data-l="en" lang="en"><div class="sb"><h3>Navigation</h3><a href="#en-menu">Main Page</a><h3>Start</h3><a href="#en-first-launch">Your first launch</a><a href="#en-tubes">Tubes and powder</a><h3>Make shells</h3><a href="#en-stars">Stars</a><a href="#en-shell">Building a shell</a><a href="#en-effects">Shell effects and tails</a><a href="#en-crate">Crate of shells</a><h3>Launch</h3><a href="#en-several-tubes">Launching several tubes</a><a href="#en-tilting">Tilting a tube</a><a href="#en-small-shells">Small shells in a big tube</a><a href="#en-fountains">Star fountains</a><a href="#en-sparklers">Sparklers</a><h3>Danger</h3><a href="#en-cannonball">Human cannonball</a><a href="#en-by-hand">Lighting a shell by hand</a><a href="#en-accidents">Accidents</a><a href="#en-fire">Fire and bombs</a><h3>World and server</h3><a href="#en-rain">Rain and parchment</a><a href="#en-animals">Animals, soot and smoke</a><a href="#en-servers">Creative mode and servers</a></div><div class="sb"><h3>Links</h3><a href="https://mods.vintagestory.at/fireworks">Mod page</a><a href="https://wiki.vintagestory.at/">Vintage Story Wiki</a></div></div><div data-l="fr" lang="fr"><div class="sb"><h3>Navigation</h3><a href="#fr-menu">Accueil</a><h3>Commencer</h3><a href="#fr-first-launch">Premier tir</a><a href="#fr-tubes">Les tubes et la poudre</a><h3>Fabriquer</h3><a href="#fr-stars">Les étoiles</a><a href="#fr-shell">Fabriquer une bombe</a><a href="#fr-effects">Effets de bombe et traînées</a><a href="#fr-crate">La caisse à bombes</a><h3>Tirer</h3><a href="#fr-several-tubes">Tirer plusieurs tubes</a><a href="#fr-tilting">Pencher un tube</a><a href="#fr-small-shells">Petites bombes dans un gros tube</a><a href="#fr-fountains">Fontaines d'étoiles</a><a href="#fr-sparklers">Bâtons à étincelles</a><h3>Danger</h3><a href="#fr-cannonball">Homme-canon</a><a href="#fr-by-hand">Allumer une bombe à la main</a><a href="#fr-accidents">Les accidents</a><a href="#fr-fire">Le feu et les explosions</a><h3>Monde et serveur</h3><a href="#fr-rain">La pluie et le parchemin</a><a href="#fr-animals">Animaux, suie et fumée</a><a href="#fr-servers">Mode créatif et serveurs</a></div><div class="sb"><h3>Liens</h3><a href="https://mods.vintagestory.at/fireworks">Page du mod</a><a href="https://wiki.vintagestory.at/">Wiki de Vintage Story</a></div></div></aside><main><article id="en-menu" lang="en" data-t="Main Page"><h1>Main Page</h1><div class="tabs"><span><a class="on" href="#en-menu">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-menu">français</a></span></div><div class="disc"><b>Spoiler warning</b><p>The game does not show any of this. The numbers are the default settings of the mod. Distances are in blocks.</p></div><div class="wel"><table class="ib"><tr><th colspan="2">Fireworks</th></tr><tr><td colspan="2" class="im"><img src="icon.png" alt="" width="128" height="128"></td></tr><tr><td><b>Authors</b></td><td>Super_miam, Arty</td></tr><tr><td><b>Version</b></td><td>1.3.0</td></tr><tr><td><b>Game</b></td><td>1.22.8</td></tr><tr><td><b>Needed on</b></td><td>Client and server</td></tr><tr><td><b>Requires</b></td><td>Nothing</td></tr><tr><td><b>Optional</b></td><td>Carry On</td></tr></table><p><b>Fireworks</b> is a mod for Vintage Story. You build your own shells star by star, load them into mortar tubes and light the fuse.</p><p>New here? Begin with <a href="#en-first-launch">your first launch</a>.</p><p>Sizes are written S (small), M (medium) and L (large). "Powder" means blasting powder.</p><img class="wi" src="launch.jpg" alt="" width="960" height="540"></div><div class="box"><h2>Fireworks topics</h2><div class="cols"><div><h3>Start</h3><ul><li><a href="#en-first-launch">Your first launch</a></li><li><a href="#en-tubes">Tubes and powder</a></li></ul></div><div><h3>Make shells</h3><ul><li><a href="#en-stars">Stars</a></li><li><a href="#en-shell">Building a shell</a></li><li><a href="#en-effects">Shell effects and tails</a></li><li><a href="#en-crate">Crate of shells</a></li></ul></div><div><h3>Launch</h3><ul><li><a href="#en-several-tubes">Launching several tubes</a></li><li><a href="#en-tilting">Tilting a tube</a></li><li><a href="#en-small-shells">Small shells in a big tube</a></li><li><a href="#en-fountains">Star fountains</a></li><li><a href="#en-sparklers">Sparklers</a></li></ul></div><div><h3>Danger</h3><ul><li><a href="#en-cannonball">Human cannonball</a></li><li><a href="#en-by-hand">Lighting a shell by hand</a></li><li><a href="#en-accidents">Accidents</a></li><li><a href="#en-fire">Fire and bombs</a></li></ul></div><div><h3>World and server</h3><ul><li><a href="#en-rain">Rain and parchment</a></li><li><a href="#en-animals">Animals, soot and smoke</a></li><li><a href="#en-servers">Creative mode and servers</a></li></ul></div></div></div></article><article id="en-first-launch" lang="en" data-t="Your first launch"><h1>Your first launch</h1><div class="tabs"><span><a class="on" href="#en-first-launch">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-first-launch">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div><figure><img src="launch.jpg" alt="" width="960" height="540" loading="lazy"><figcaption>A shell bursting over the player.</figcaption></figure>
 <ol>
 <li>Place an S tube outside, on stone or bare soil. Grass can catch fire if something goes wrong.</li>
 <li>Right click with powder, 2 times.</li>
@@ -37,8 +42,8 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </ol>
 <p>To unload a tube, right click with an empty hand: the shell comes out first, then the powder. Breaking the tube gives everything back.</p>
 <p>A block holds up to four S tubes, one per corner. M and L tubes take the whole block, and an L needs a free block above it.</p>
-</section><section id="en-tubes"><h2>Tubes and powder</h2>
-<div class="scroll" tabindex="0"><table>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-tubes" lang="en" data-t="Tubes and powder"><h1>Tubes and powder</h1><div class="tabs"><span><a class="on" href="#en-tubes">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-tubes">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div><figure><img src="tubes.jpg" alt="" width="960" height="540" loading="lazy"><figcaption>Mortar tubes, ready to fire.</figcaption></figure>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Tube</th>
@@ -67,10 +72,10 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <td>2</td>
 </tr>
 </tbody>
-</table></div>
+</table></div><div class="recs"><table class="wt rec"><tr><th>Ingredients</th><th>Crafting Recipe</th></tr><tr><td>6x Plank<br>2x Hoop</td><td class="gc"><div class="gr"><i title="Plank">Plank</i><i title="Hoop">Hoop</i><i title="Plank">Plank</i><i title="Plank">Plank</i><i></i><i title="Plank">Plank</i><i title="Plank">Plank</i><i title="Hoop">Hoop</i><i title="Plank">Plank</i></div><i class="out">S tube</i></td></tr></table><table class="wt rec"><tr><th>Ingredients</th><th>Crafting Recipe</th></tr><tr><td>12x Plank<br>2x Hoop<br>1x Metal plate</td><td class="gc"><div class="gr"><i title="Plank">Plank<sub>2</sub></i><i title="Hoop">Hoop</i><i title="Plank">Plank<sub>2</sub></i><i title="Plank">Plank<sub>2</sub></i><i title="Hoop">Hoop</i><i title="Plank">Plank<sub>2</sub></i><i title="Plank">Plank<sub>2</sub></i><i title="Metal plate">Metal plate</i><i title="Plank">Plank<sub>2</sub></i></div><i class="out">M tube</i></td></tr></table><table class="wt rec"><tr><th>Ingredients</th><th>Crafting Recipe</th></tr><tr><td>20x Plank<br>4x Hoop<br>2x Metal plate</td><td class="gc"><div class="gr"><i title="Plank">Plank<sub>4</sub></i><i title="Hoop">Hoop<sub>2</sub></i><i title="Plank">Plank<sub>4</sub></i><i title="Plank">Plank<sub>4</sub></i><i title="Hoop">Hoop<sub>2</sub></i><i title="Plank">Plank<sub>4</sub></i><i title="Metal plate">Metal plate</i><i title="Plank">Plank<sub>4</sub></i><i title="Metal plate">Metal plate</i></div><i class="out">L tube</i></td></tr></table></div>
 <p>Planks go in the left and right columns, hoops in the middle one. Plates go in the bottom row: in the middle for the M, in both corners for the L. Use a single wood and a single metal. The wood only changes the look.</p>
 <p><strong>The metal of the hoops decides how much powder is safe.</strong> Each powder above that adds a 25% risk of blowing up on the ground.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Safe powder</th>
@@ -126,9 +131,9 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </table></div>
 <p>Clouds are about 146 above sea level in a world of normal height, so an L usually bursts above them. When the burst is far away, the bang reaches you later: sound travels at 340 blocks per second.</p>
 <p>A shell launched without powder in the tube bursts at the opening, without damaging it.</p>
-</section><section id="en-stars"><h2>Stars</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-stars" lang="en" data-t="Stars"><h1>Stars</h1><div class="tabs"><span><a class="on" href="#en-stars">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-stars">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div>
 <p>4 powder + 4 of the coloring make 32 stars.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Color</th>
@@ -162,8 +167,8 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tr>
 </tbody>
 </table></div>
-<p><strong>Effects</strong>: put 16 stars of one color in the grid with one ingredient. A star has only one effect, and a new one replaces it.</p>
-<div class="scroll" tabindex="0"><table>
+<h2 id="en-stars-1">Effects</h2><p>Put 16 stars of one color in the grid with one ingredient. A star has only one effect, and a new one replaces it.</p>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Effect</th>
@@ -199,7 +204,7 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tr>
 </tbody>
 </table></div>
-</section><section id="en-shell"><h2>Building a shell</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-shell" lang="en" data-t="Building a shell"><h1>Building a shell</h1><div class="tabs"><span><a class="on" href="#en-shell">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-shell">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div><figure><img src="shells.jpg" alt="" width="960" height="540" loading="lazy"><figcaption>A workshop where shells are made.</figcaption></figure><nav class="toc" aria-label="Contents"><div><span>Contents</span><button data-h="hide" data-s="show">hide</button></div><ol><li><a href="#en-shell-1">Guides</a></li><li><a href="#en-shell-2">Fixing a mistake</a></li><li><a href="#en-shell-3">What you will see</a></li><li><a href="#en-shell-4">Double ball</a></li></ol></nav>
 <ol>
 <li>Right click a table with parchment to fold a half shell. It starts as an S. While it is empty, right click it with 5 more sheets to make it an M, then 5 more for an L.</li>
 <li>Right click the compartments with your stars. Clicking a star stacks the next one above it, and Ctrl + Shift + right click fills a whole line.</li>
@@ -207,7 +212,7 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>If you want a shell effect, right click with its ingredient.</li>
 <li>Right click a compartment without a star with an empty hand to close the shell.</li>
 </ol>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Half shell</th>
@@ -241,11 +246,11 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tr>
 </tbody>
 </table></div>
-<p><strong>Guides</strong>: Shift + right click the half shell to outline a ball or a ring in green.</p>
-<p><strong>Fixing a mistake</strong>: right click a star with an empty hand to take it back. If the stars are locked, click the center first to remove the powder, then the effect, then the small shell if there is one.</p>
-<p><strong>What you will see</strong>: each star makes 3 in the sky. The top edge of the half shell is the outline of the burst, seen from where you light the tube. The stars below it fill the front and the back.</p>
+<h2 id="en-shell-1">Guides</h2><p>Shift + right click the half shell to outline a ball or a ring in green.</p>
+<h2 id="en-shell-2">Fixing a mistake</h2><p>Right click a star with an empty hand to take it back. If the stars are locked, click the center first to remove the powder, then the effect, then the small shell if there is one.</p>
+<h2 id="en-shell-3">What you will see</h2><p>Each star makes 3 in the sky. The top edge of the half shell is the outline of the burst, seen from where you light the tube. The stars below it fill the front and the back.</p>
 <p><strong>Powder in the center</strong> sets the width of the burst:</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Powder</th>
@@ -301,7 +306,7 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tbody>
 </table></div>
 <p>Without it, the shell burns on its way up in the colors of its stars.</p>
-<p><strong>Double ball</strong>: an M can hold a closed S shell in its center, and an L can hold an S or an M. Both burst at the same time, one inside the other, each with its own colors and effect.</p>
+<h2 id="en-shell-4">Double ball</h2><p>An M can hold a closed S shell in its center, and an L can hold an S or an M. Both burst at the same time, one inside the other, each with its own colors and effect.</p>
 <ul>
 <li>Right click the half shell with the small shell, before adding the powder. Only one per shell.</li>
 <li>With the same powder in both, the inner ball is half as wide as the big one. The powder in the small shell sets its width.</li>
@@ -309,9 +314,9 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>For the risk in the tube, only the shell with the most powder counts.</li>
 <li>An M that already holds an S can go into an L: that makes three balls.</li>
 </ul>
-</section><section id="en-effects"><h2>Shell effects and tails</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-effects" lang="en" data-t="Shell effects and tails"><h1>Shell effects and tails</h1><div class="tabs"><span><a class="on" href="#en-effects">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-effects">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div>
 <p><strong>Effects</strong> go into the open half shell, one per shell. Each takes 1 ingredient.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Effect</th>
@@ -353,7 +358,7 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tbody>
 </table></div>
 <p><strong>Tails</strong> go on a closed shell. Place it on the ground or on a table with Shift + right click, then right click it with 1 ingredient. A tail cannot be removed.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Tail</th>
@@ -379,22 +384,22 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tr>
 </tbody>
 </table></div>
-</section><section id="en-crate"><h2>Crate of shells</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-crate" lang="en" data-t="Crate of shells"><h1>Crate of shells</h1><div class="tabs"><span><a class="on" href="#en-crate">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-crate">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div>
 <p>Only with the Carry On mod. Carry On 2 also needs CarryOnLib.</p>
 <ul>
 <li><strong>Recipe</strong>: 2 planks, 1 hoop, 2 planks / rope, empty, rope / 2 planks in each slot. One kind of wood.</li>
 <li><strong>Holds</strong>: 48 S, 8 M or 4 L, one size at a time. Right click with shells to add one, with an empty hand to take one. Hold Ctrl to move as many as possible.</li>
 <li><strong>Carrying</strong>: hold Shift + right click with empty hands. The shells stay inside.</li>
-</ul>
-</section><section id="en-several-tubes"><h2>Launching several tubes</h2>
-<p><strong>Synchro cord</strong>: all the tubes you tie launch at the same moment. 1 flax twine with 4 powder around it makes 4 cords.</p>
+</ul><div class="recs"><table class="wt rec"><tr><th>Ingredients</th><th>Crafting Recipe</th></tr><tr><td>10x Plank<br>1x Hoop<br>2x Rope</td><td class="gc"><div class="gr"><i title="Plank">Plank<sub>2</sub></i><i title="Hoop">Hoop</i><i title="Plank">Plank<sub>2</sub></i><i title="Rope">Rope</i><i></i><i title="Rope">Rope</i><i title="Plank">Plank<sub>2</sub></i><i title="Plank">Plank<sub>2</sub></i><i title="Plank">Plank<sub>2</sub></i></div><i class="out">Crate</i></td></tr></table></div>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-several-tubes" lang="en" data-t="Launching several tubes"><h1>Launching several tubes</h1><div class="tabs"><span><a class="on" href="#en-several-tubes">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-several-tubes">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div>
+<h2 id="en-several-tubes-1">Synchro cord</h2><p>All the tubes you tie launch at the same moment. 1 flax twine with 4 powder around it makes 4 cords.</p>
 <ul>
 <li>Right click a tube with the cord, then another one, up to 5 blocks apart. Do the same again to take the cord back.</li>
 <li>A tube can have several cords, and sizes can be mixed.</li>
 <li>Light any one of the tubes. The cord burns away.</li>
 </ul>
-<p><strong>Ground fuses</strong>: to light from a distance, or to launch one tube after another.</p>
-<div class="scroll" tabindex="0"><table>
+<h2 id="en-several-tubes-2">Ground fuses</h2><p>To light from a distance, or to launch one tube after another.</p>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Fuse</th>
@@ -421,11 +426,11 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>To wait longer, right click a piece with more fuses of the same kind: up to 10 in one block, so 50 seconds for a slow one.</li>
 <li>A tube that you light also lights the fuse in front of its notch, so one line can go from tube to tube.</li>
 <li>Breaking a piece ahead of the fire stops it.</li>
-</ul>
-</section><section id="en-tilting"><h2>Tilting a tube</h2>
+</ul><div class="recs"><table class="wt rec"><tr><th>Ingredients</th><th>Crafting Recipe</th></tr><tr><td>4x Powder<br>1x Flax twine</td><td class="gc"><div class="gr"><i></i><i title="Powder">Powder</i><i></i><i title="Powder">Powder</i><i title="Flax twine">Flax twine</i><i title="Powder">Powder</i><i></i><i title="Powder">Powder</i><i></i></div><i class="out">4 synchro cords</i></td></tr></table><table class="wt rec"><tr><th>Ingredients</th><th>Crafting Recipe</th></tr><tr><td>1x Powder<br>1x Flax twine</td><td class="gc"><div class="gr"><i></i><i title="Powder">Powder</i><i></i><i></i><i title="Flax twine">Flax twine</i><i></i><i></i><i></i><i></i></div><i class="out">4 slow fuses</i></td></tr></table><table class="wt rec"><tr><th>Ingredients</th><th>Crafting Recipe</th></tr><tr><td>2x Powder<br>1x Flax twine</td><td class="gc"><div class="gr"><i></i><i></i><i></i><i title="Powder">Powder</i><i title="Flax twine">Flax twine</i><i title="Powder">Powder</i><i></i><i></i><i></i></div><i class="out">4 fast fuses</i></td></tr></table></div>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-tilting" lang="en" data-t="Tilting a tube"><h1>Tilting a tube</h1><div class="tabs"><span><a class="on" href="#en-tilting">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-tilting">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div>
 <p>Aim at the tube with a wrench. Right click pushes it away from you, left click pulls it towards you, by 10° each time. 0° is straight up, 90° is lying on the ground.</p>
 <p>This is where the shell bursts with the recommended powder, on flat ground. The first number is the height above the ground, the second is the distance.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Angle</th>
@@ -492,17 +497,17 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tbody>
 </table></div>
 <p><strong>From 50°, the tube shoots straight ahead.</strong> A shell that touches the ground skips along it until its fuse runs out. Do not put a solid block right in front of the opening: the shell would stay in the tube and explode there.</p>
-<p><strong>Room needed beyond 30°:</strong></p>
+<h2 id="en-tilting-1">Room needed beyond 30°</h2>
 <ul>
 <li>S: two at most per block, side by side.</li>
 <li>M and L: they stick out over the block in front. For an L, that block must be free.</li>
 <li>When the tube lies down, its notch is at the back: a ground fuse has to come from there.</li>
 </ul>
 <p><strong>For a fan</strong>, put a straight tube in the middle, tilt the others more and more outwards, and tie them all with cord.</p>
-</section><section id="en-small-shells"><h2>Small shells in a big tube</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-small-shells" lang="en" data-t="Small shells in a big tube"><h1>Small shells in a big tube</h1><div class="tabs"><span><a class="on" href="#en-small-shells">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-small-shells">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div>
 <p>An M tube holds up to 4 S shells. An L holds up to 16 S or 4 M. Do not mix sizes, but any colors and effects will do. Ctrl + right click loads as many as fit.</p>
 <p>Small shells launch together, spread out and burst within a second. <strong>They do not go as high as one big shell launched with the same powder:</strong></p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Load</th>
@@ -524,9 +529,9 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tr>
 </tbody>
 </table></div>
-</section><section id="en-fountains"><h2>Star fountains</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-fountains" lang="en" data-t="Star fountains"><h1>Star fountains</h1><div class="tabs"><span><a class="on" href="#en-fountains">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-fountains">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div>
 <p>Put stars in a tube, without powder or shell, and light it. They burn one per second, starting with the last one you put in.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Tube</th>
@@ -557,22 +562,22 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tbody>
 </table></div>
 <p>You can mix colors and star effects. A fountain is never dangerous and does not scare animals.</p>
-</section><section id="en-sparklers"><h2>Sparklers</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-sparklers" lang="en" data-t="Sparklers"><h1>Sparklers</h1><div class="tabs"><span><a class="on" href="#en-sparklers">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-sparklers">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div><figure><img src="pie.jpg" alt="" width="960" height="540" loading="lazy"><figcaption>A sparkler on a pie.</figcaption></figure>
 <p>1 stick + 1 resin + 1 powdered charcoal make 1 sparkler. Light it like a torch, on a lit firepit or a placed torch.</p>
 <ul>
 <li>It burns for 90 seconds, in either hand. It pauses in your inventory, but not on the ground.</li>
 <li>Swimming puts it out. You can light it again.</li>
 <li>It lights tubes, fuses, shells on the ground and other planted sparklers, nothing else. It does not hurt or start fires.</li>
 </ul>
-<p><strong>Effects</strong>: 1 to 4 new sparklers with 1 ingredient, always used up. Crackle, Strobe and Fish take the same ingredients as the stars. For Color Change, use a red, green, blue, purple or white star: the sparks slowly turn from gold to that color.</p>
-<p><strong>On a pie or a loaf of bread</strong>: right click with a sparkler to plant it, like a birthday candle. A whole baked pie takes 9, a loaf takes 1.</p>
+<h2 id="en-sparklers-1">Effects</h2><p>1 to 4 new sparklers with 1 ingredient, always used up. Crackle, Strobe and Fish take the same ingredients as the stars. For Color Change, use a red, green, blue, purple or white star: the sparks slowly turn from gold to that color.</p>
+<h2 id="en-sparklers-2">On a pie or a loaf of bread</h2><p>Right click with a sparkler to plant it, like a birthday candle. A whole baked pie takes 9, a loaf takes 1.</p>
 <ul>
 <li>A torch, a firestarter or a lit sparkler lights them all at once.</li>
 <li>They burn as long as in the hand, then disappear.</li>
 <li>To take one back, right click it with an empty hand. To take the pie, click beside the sparklers.</li>
 <li>If you cut a slice, its sparklers and the middle one fall off. If you take the pie, they all fall off.</li>
 </ul>
-</section><section id="en-cannonball"><h2>Human cannonball</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-cannonball" lang="en" data-t="Human cannonball"><h1>Human cannonball</h1><div class="tabs"><span><a class="on" href="#en-cannonball">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-cannonball">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div>
 <p>L tubes are hollow. Stand in the center of the opening to drop in, and jump to get out. This also works in a tilted tube, up to 40°. Nobody can load, cover or tilt the tube while you are inside.</p>
 <p>If you are in an L, or standing on a tube of any size, when it launches a shell, you take off with it. Animals too.</p>
 <ul>
@@ -580,7 +585,7 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>The launch deals 0.75 damage per powder in the tube. The fall comes on top, and armor does not help with that one.</li>
 <li>With powder and no shell, you stay on the ground and take 1.5 damage per powder. 10 powder kill a player with the basic 15 health points and no armor.</li>
 </ul>
-</section><section id="en-by-hand"><h2>Lighting a shell by hand</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-by-hand" lang="en" data-t="Lighting a shell by hand"><h1>Lighting a shell by hand</h1><div class="tabs"><span><a class="on" href="#en-by-hand">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-by-hand">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div>
 <p>Place a shell on the ground, then hold right click on it with a torch, a firestarter or a lit sparkler. <strong>It explodes after 5 seconds.</strong> The other shells in the same block go off right after.</p>
 <p><strong>It hurts within 7 blocks for an S, 11 for an M and 16 for an L.</strong> It can start fires, but breaks nothing. A wall of solid blocks protects you.</p>
 <ul>
@@ -588,11 +593,11 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>In your inventory, the fuse stops. It starts again as soon as you hold the shell.</li>
 <li>To put it out, throw it into water, or walk into water while holding it. It is then as good as new.</li>
 </ul>
-<p><strong>Hot potato</strong>: a launched shell that already bounced, off a wall, a ceiling or the ground, can be caught with a right click, empty hand. It explodes when it was going to since the launch, even in a bag or a chest, and nothing puts it out. With the recommended powder, an S bursts 1.8 seconds after the launch, an M 3 seconds, an L 4.7 seconds.</p>
+<h2 id="en-by-hand-1">Hot potato</h2><p>A launched shell that already bounced, off a wall, a ceiling or the ground, can be caught with a right click, empty hand. It explodes when it was going to since the launch, even in a bag or a chest, and nothing puts it out. With the recommended powder, an S bursts 1.8 seconds after the launch, an M 3 seconds, an L 4.7 seconds.</p>
 <p><strong>In water</strong>, a shell that explodes hurts nobody and starts no fire. It is the only way to get rid of a hot potato without damage.</p>
-</section><section id="en-accidents"><h2>Accidents</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-accidents" lang="en" data-t="Accidents"><h1>Accidents</h1><div class="tabs"><span><a class="on" href="#en-accidents">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-accidents">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div>
 <p>When a tube blows up, the shell bursts on the ground.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Tube</th>
@@ -632,9 +637,9 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>Whoever is in or on the tube at launch only takes the damage of the launch.</li>
 </ul>
 <p><strong>A launched shell that hits a block</strong> bounces off and bursts at its usual time, even if the block was placed after the launch. Less than 4 blocks above the ground, it is as dangerous as a shell lit by hand.</p>
-</section><section id="en-fire"><h2>Fire and bombs</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-fire" lang="en" data-t="Fire and bombs"><h1>Fire and bombs</h1><div class="tabs"><span><a class="on" href="#en-fire">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-fire">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div>
 <p>What can go off without anyone lighting it:</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Next to...</th>
@@ -671,13 +676,13 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tbody>
 </table></div>
 <p><strong>Fire does not catch right away.</strong> Every second, a tube or a fuse has a 40% chance to light, and a shell a 20% chance to explode.</p>
-<p><strong>To stay safe:</strong></p>
+<h2 id="en-fire-1">To stay safe</h2>
 <ul>
 <li>A wall of solid blocks stops fire.</li>
 <li>A soaked tube does not light.</li>
 <li>A reinforced block resists base game bombs.</li>
 </ul>
-</section><section id="en-rain"><h2>Rain and parchment</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-rain" lang="en" data-t="Rain and parchment"><h1>Rain and parchment</h1><div class="tabs"><span><a class="on" href="#en-rain">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-rain">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div>
 <p><strong>Cover your tubes with a blank parchment, or rain will soak them and they will not light.</strong></p>
 <ol>
 <li>Load the tube first: nothing goes in once it is covered.</li>
@@ -685,7 +690,7 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>Light it as usual. The shot goes through the sheet, which is lost.</li>
 </ol>
 <p>To take the parchment back, right click with an empty hand.</p>
-<p><strong>Without parchment, in heavy rain:</strong></p>
+<h2 id="en-rain-1">Without parchment, in heavy rain</h2>
 <ul>
 <li>The tube is soaked in 1.5 in-game hours, about 3 minutes.</li>
 <li>The wetter it is, the lower it shoots, down to half its height.</li>
@@ -694,26 +699,26 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </ul>
 <p><strong>Fuses and cords</strong> cannot be covered, and rain can put them out. In heavy rain, a 10-block line makes it to the end 2 times out of 10 with slow fuse, 7 times out of 10 with fast fuse. You can light it again where it stopped.</p>
 <p>Snow does nothing.</p>
-</section><section id="en-animals"><h2>Animals, soot and smoke</h2>
-<p><strong>Animals</strong></p>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-animals" lang="en" data-t="Animals, soot and smoke"><h1>Animals, soot and smoke</h1><div class="tabs"><span><a class="on" href="#en-animals">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-animals">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div><nav class="toc" aria-label="Contents"><div><span>Contents</span><button data-h="hide" data-s="show">hide</button></div><ol><li><a href="#en-animals-1">Animals</a></li><li><a href="#en-animals-2">Soot</a></li><li><a href="#en-animals-3">Smoke</a></li></ol></nav>
+<h2 id="en-animals-1">Animals</h2>
 <ul>
 <li>Launches and bursts make them run for 8 seconds, wolves and bears included.</li>
 <li>Distance: 40 blocks for an S, 65 for an M, 100 for an L.</li>
 <li>Farm animals get used to it with each generation, and are no longer afraid at the tenth.</li>
 <li>Traders, monsters, fish and tamed elk do not react.</li>
 </ul>
-<p><strong>Soot</strong></p>
+<h2 id="en-animals-2">Soot</h2>
 <ul>
 <li>It blackens a tube in about 8 launches. It is only for looks.</li>
 <li>To wash it off, hold right click with a full watering can. Rain is not enough.</li>
 </ul>
-<p><strong>Smoke</strong></p>
+<h2 id="en-animals-3">Smoke</h2>
 <ul>
 <li>In calm, dry weather, it stays for up to 27 seconds and builds up if you launch several shells in a row.</li>
 <li>In strong wind or heavy rain, it is gone in about 6 seconds.</li>
 </ul>
-</section><section id="en-servers"><h2>Creative mode and servers</h2>
-<div class="scroll" tabindex="0"><table>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="en-servers" lang="en" data-t="Creative mode and servers"><h1>Creative mode and servers</h1><div class="tabs"><span><a class="on" href="#en-servers">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Download</a></span></div><div class="langs"><b>Other languages:</b><span><b>English</b><a href="#fr-servers">français</a></span></div><div class="ver">This wiki is up to date for Fireworks <b>1.3.0</b> and Vintage Story <b>1.22.8</b>.</div>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Command</th>
@@ -753,11 +758,7 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li><strong>Claims</strong>: an accident burns and breaks nothing where the player who lit it cannot build. A fire outside a claim sets nothing off inside it. A shell thrown onto someone's land starts no fire there, unless everyone who held it can build there.</li>
 <li><strong>PvP off</strong>: a launch, a hit or an accident hurts no other player than the one who lit it. A shell passed from hand to hand no longer hurts any player. A shell set off by a nearby fire still hurts everyone.</li>
 <li><strong>Distance</strong>: a firework is not drawn beyond your view distance, you only hear it. Players more than 1600 blocks away receive nothing.</li>
-</ul></section></main></div>
-<footer><a href="https://mods.vintagestory.at/fireworks">Mod page</a></footer><a class="up" href="#en-menu">Menu</a></div><div class="lang" data-l="fr" lang="fr">
-<header id="fr-menu"><div class="hero"><h1>Fireworks</h1><p>Le wiki du mod Vintage Story</p><p class="v">Version 1.3.0, Vintage Story 1.22.8</p></div></header>
-<nav class="home" aria-label="Sujets"><p class="go">Choisis un sujet</p><div class="grid"><div class="g"><h2>Commencer</h2><ul><li><a href="#fr-first-launch"><b>Premier tir</b><span>5 étapes</span></a></li><li><a href="#fr-tubes"><b>Les tubes et la poudre</b><span>Recettes, poudre, hauteurs</span></a></li></ul></div><div class="g"><h2>Fabriquer</h2><ul><li><a href="#fr-stars"><b>Les étoiles</b><span>6 couleurs, 5 effets</span></a></li><li><a href="#fr-shell"><b>Fabriquer une bombe</b><span>Demi-coque, guides, double boule</span></a></li><li><a href="#fr-effects"><b>Effets de bombe et traînées</b><span>6 effets, 4 traînées</span></a></li><li><a href="#fr-crate"><b>La caisse à bombes</b><span>Avec Carry On</span></a></li></ul></div><div class="g"><h2>Tirer</h2><ul><li><a href="#fr-several-tubes"><b>Tirer plusieurs tubes</b><span>Ficelle de synchro et mèches</span></a></li><li><a href="#fr-tilting"><b>Pencher un tube</b><span>De tout droit à couché</span></a></li><li><a href="#fr-small-shells"><b>Petites bombes dans un gros tube</b><span>Jusqu'à 16 bombes d'un coup</span></a></li><li><a href="#fr-fountains"><b>Fontaines d'étoiles</b><span>Des étoiles sans poudre</span></a></li><li><a href="#fr-sparklers"><b>Bâtons à étincelles</b><span>Effets, tartes et pains</span></a></li></ul></div><div class="g"><h2>Jouer avec le danger</h2><ul><li><a href="#fr-cannonball"><b>Homme-canon</b><span>Entrer dedans, s'envoler</span></a></li><li><a href="#fr-by-hand"><b>Allumer une bombe à la main</b><span>5 secondes, patate chaude</span></a></li><li><a href="#fr-accidents"><b>Les accidents</b><span>Ce qui brûle, ce qui blesse</span></a></li><li><a href="#fr-fire"><b>Le feu et les explosions</b><span>Ce qui part tout seul</span></a></li></ul></div><div class="g"><h2>Monde et serveur</h2><ul><li><a href="#fr-rain"><b>La pluie et le parchemin</b><span>Garder ses tubes au sec</span></a></li><li><a href="#fr-animals"><b>Animaux, suie et fumée</b><span>Suie et fumée aussi</span></a></li><li><a href="#fr-servers"><b>Mode créatif et serveurs</b><span>Commandes et réglages</span></a></li></ul></div></div><p class="note">Spoilers : le jeu n'affiche rien de tout ça. Ce sont les valeurs par défaut du mod. Les distances sont en blocs.</p><p>Les tailles sont notées S (petite), M (moyenne) et L (grande). « Poudre » veut dire poudre explosive.</p></nav>
-<div class="wrap"><aside aria-label="Sujets"><p>Commencer</p><a href="#fr-first-launch">Premier tir</a><a href="#fr-tubes">Les tubes et la poudre</a><p>Fabriquer</p><a href="#fr-stars">Les étoiles</a><a href="#fr-shell">Fabriquer une bombe</a><a href="#fr-effects">Effets de bombe et traînées</a><a href="#fr-crate">La caisse à bombes</a><p>Tirer</p><a href="#fr-several-tubes">Tirer plusieurs tubes</a><a href="#fr-tilting">Pencher un tube</a><a href="#fr-small-shells">Petites bombes dans un gros tube</a><a href="#fr-fountains">Fontaines d'étoiles</a><a href="#fr-sparklers">Bâtons à étincelles</a><p>Jouer avec le danger</p><a href="#fr-cannonball">Homme-canon</a><a href="#fr-by-hand">Allumer une bombe à la main</a><a href="#fr-accidents">Les accidents</a><a href="#fr-fire">Le feu et les explosions</a><p>Monde et serveur</p><a href="#fr-rain">La pluie et le parchemin</a><a href="#fr-animals">Animaux, suie et fumée</a><a href="#fr-servers">Mode créatif et serveurs</a></aside><main><section id="fr-first-launch"><h2>Premier tir</h2>
+</ul><div class="clear"></div><table class="nb"><tr><th colspan="2">Fireworks topics</th></tr><tr><th>Start</th><td><a href="#en-first-launch">Your first launch</a> • <a href="#en-tubes">Tubes and powder</a></td></tr><tr><th>Make shells</th><td><a href="#en-stars">Stars</a> • <a href="#en-shell">Building a shell</a> • <a href="#en-effects">Shell effects and tails</a> • <a href="#en-crate">Crate of shells</a></td></tr><tr><th>Launch</th><td><a href="#en-several-tubes">Launching several tubes</a> • <a href="#en-tilting">Tilting a tube</a> • <a href="#en-small-shells">Small shells in a big tube</a> • <a href="#en-fountains">Star fountains</a> • <a href="#en-sparklers">Sparklers</a></td></tr><tr><th>Danger</th><td><a href="#en-cannonball">Human cannonball</a> • <a href="#en-by-hand">Lighting a shell by hand</a> • <a href="#en-accidents">Accidents</a> • <a href="#en-fire">Fire and bombs</a></td></tr><tr><th>World and server</th><td><a href="#en-rain">Rain and parchment</a> • <a href="#en-animals">Animals, soot and smoke</a> • <a href="#en-servers">Creative mode and servers</a></td></tr></table></article><article id="fr-menu" lang="fr" data-t="Accueil"><h1>Accueil</h1><div class="tabs"><span><a class="on" href="#fr-menu">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-menu">English</a><b>français</b></span></div><div class="disc"><b>Attention, spoilers</b><p>Le jeu n'affiche rien de tout ça. Les chiffres sont les réglages par défaut du mod. Les distances sont en blocs.</p></div><div class="wel"><table class="ib"><tr><th colspan="2">Fireworks</th></tr><tr><td colspan="2" class="im"><img src="icon.png" alt="" width="128" height="128"></td></tr><tr><td><b>Auteurs</b></td><td>Super_miam, Arty</td></tr><tr><td><b>Version</b></td><td>1.3.0</td></tr><tr><td><b>Jeu</b></td><td>1.22.8</td></tr><tr><td><b>Nécessaire sur</b></td><td>Client et serveur</td></tr><tr><td><b>Demande</b></td><td>Rien</td></tr><tr><td><b>Facultatif</b></td><td>Carry On</td></tr></table><p><b>Fireworks</b> est un mod pour Vintage Story. Tu fabriques tes bombes étoile par étoile, tu les charges dans des tubes de mortier et tu allumes la mèche.</p><p>Tu débutes ? Commence par ton <a href="#fr-first-launch">premier tir</a>.</p><p>Les tailles sont notées S (petite), M (moyenne) et L (grande). « Poudre » veut dire poudre explosive.</p><img class="wi" src="launch.jpg" alt="" width="960" height="540"></div><div class="box"><h2>Les sujets de Fireworks</h2><div class="cols"><div><h3>Commencer</h3><ul><li><a href="#fr-first-launch">Premier tir</a></li><li><a href="#fr-tubes">Les tubes et la poudre</a></li></ul></div><div><h3>Fabriquer</h3><ul><li><a href="#fr-stars">Les étoiles</a></li><li><a href="#fr-shell">Fabriquer une bombe</a></li><li><a href="#fr-effects">Effets de bombe et traînées</a></li><li><a href="#fr-crate">La caisse à bombes</a></li></ul></div><div><h3>Tirer</h3><ul><li><a href="#fr-several-tubes">Tirer plusieurs tubes</a></li><li><a href="#fr-tilting">Pencher un tube</a></li><li><a href="#fr-small-shells">Petites bombes dans un gros tube</a></li><li><a href="#fr-fountains">Fontaines d'étoiles</a></li><li><a href="#fr-sparklers">Bâtons à étincelles</a></li></ul></div><div><h3>Danger</h3><ul><li><a href="#fr-cannonball">Homme-canon</a></li><li><a href="#fr-by-hand">Allumer une bombe à la main</a></li><li><a href="#fr-accidents">Les accidents</a></li><li><a href="#fr-fire">Le feu et les explosions</a></li></ul></div><div><h3>Monde et serveur</h3><ul><li><a href="#fr-rain">La pluie et le parchemin</a></li><li><a href="#fr-animals">Animaux, suie et fumée</a></li><li><a href="#fr-servers">Mode créatif et serveurs</a></li></ul></div></div></div></article><article id="fr-first-launch" lang="fr" data-t="Premier tir"><h1>Premier tir</h1><div class="tabs"><span><a class="on" href="#fr-first-launch">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-first-launch">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div><figure><img src="launch.jpg" alt="" width="960" height="540" loading="lazy"><figcaption>Une bombe éclate au-dessus du joueur.</figcaption></figure>
 <ol>
 <li>Pose un tube S dehors, sur de la pierre ou de la terre nue. L'herbe peut prendre feu si ça tourne mal.</li>
 <li>Clic droit avec de la poudre, 2 fois.</li>
@@ -767,8 +768,8 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </ol>
 <p>Pour vider un tube, clic droit à main nue : la bombe sort d'abord, puis la poudre. Casser le tube rend tout.</p>
 <p>Un bloc peut porter quatre tubes S, un par coin. Les tubes M et L prennent tout le bloc, et le L demande un bloc libre au-dessus.</p>
-</section><section id="fr-tubes"><h2>Les tubes et la poudre</h2>
-<div class="scroll" tabindex="0"><table>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-tubes" lang="fr" data-t="Les tubes et la poudre"><h1>Les tubes et la poudre</h1><div class="tabs"><span><a class="on" href="#fr-tubes">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-tubes">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div><figure><img src="tubes.jpg" alt="" width="960" height="540" loading="lazy"><figcaption>Des tubes de mortier, prêts à tirer.</figcaption></figure>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Tube</th>
@@ -797,10 +798,10 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <td>2</td>
 </tr>
 </tbody>
-</table></div>
+</table></div><div class="recs"><table class="wt rec"><tr><th>Ingrédients</th><th>Recette</th></tr><tr><td>6x Planche<br>2x Cerclage</td><td class="gc"><div class="gr"><i title="Planche">Planche</i><i title="Cerclage">Cerclage</i><i title="Planche">Planche</i><i title="Planche">Planche</i><i></i><i title="Planche">Planche</i><i title="Planche">Planche</i><i title="Cerclage">Cerclage</i><i title="Planche">Planche</i></div><i class="out">Tube S</i></td></tr></table><table class="wt rec"><tr><th>Ingrédients</th><th>Recette</th></tr><tr><td>12x Planche<br>2x Cerclage<br>1x Plaque</td><td class="gc"><div class="gr"><i title="Planche">Planche<sub>2</sub></i><i title="Cerclage">Cerclage</i><i title="Planche">Planche<sub>2</sub></i><i title="Planche">Planche<sub>2</sub></i><i title="Cerclage">Cerclage</i><i title="Planche">Planche<sub>2</sub></i><i title="Planche">Planche<sub>2</sub></i><i title="Plaque">Plaque</i><i title="Planche">Planche<sub>2</sub></i></div><i class="out">Tube M</i></td></tr></table><table class="wt rec"><tr><th>Ingrédients</th><th>Recette</th></tr><tr><td>20x Planche<br>4x Cerclage<br>2x Plaque</td><td class="gc"><div class="gr"><i title="Planche">Planche<sub>4</sub></i><i title="Cerclage">Cerclage<sub>2</sub></i><i title="Planche">Planche<sub>4</sub></i><i title="Planche">Planche<sub>4</sub></i><i title="Cerclage">Cerclage<sub>2</sub></i><i title="Planche">Planche<sub>4</sub></i><i title="Plaque">Plaque</i><i title="Planche">Planche<sub>4</sub></i><i title="Plaque">Plaque</i></div><i class="out">Tube L</i></td></tr></table></div>
 <p>Les planches vont dans les colonnes de gauche et de droite, les cerclages dans celle du milieu. Les plaques vont dans la rangée du bas : au milieu pour le M, dans les deux coins pour le L. Il faut un seul bois et un seul métal. Le bois ne change que l'aspect.</p>
 <p><strong>Le métal des cerclages décide de la poudre sans danger.</strong> Chaque poudre au-delà ajoute 25 % de risque d'exploser au sol.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Poudre sans danger</th>
@@ -856,9 +857,9 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </table></div>
 <p>Les nuages sont à environ 146 au-dessus de la mer dans un monde de hauteur normale : un L éclate donc le plus souvent au-dessus. Quand l'éclatement est loin, la détonation arrive après : le son va à 340 blocs par seconde.</p>
 <p>Une bombe allumée sans poudre dans le tube éclate à la bouche, sans l'abîmer.</p>
-</section><section id="fr-stars"><h2>Les étoiles</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-stars" lang="fr" data-t="Les étoiles"><h1>Les étoiles</h1><div class="tabs"><span><a class="on" href="#fr-stars">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-stars">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div>
 <p>4 poudres + 4 du colorant donnent 32 étoiles.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Couleur</th>
@@ -892,8 +893,8 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tr>
 </tbody>
 </table></div>
-<p><strong>Effets</strong> : mets 16 étoiles d'une même couleur sur la grille avec un ingrédient. Une étoile n'a qu'un effet, un nouveau le remplace.</p>
-<div class="scroll" tabindex="0"><table>
+<h2 id="fr-stars-1">Effets</h2><p>Mets 16 étoiles d'une même couleur sur la grille avec un ingrédient. Une étoile n'a qu'un effet, un nouveau le remplace.</p>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Effet</th>
@@ -929,7 +930,7 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tr>
 </tbody>
 </table></div>
-</section><section id="fr-shell"><h2>Fabriquer une bombe</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-shell" lang="fr" data-t="Fabriquer une bombe"><h1>Fabriquer une bombe</h1><div class="tabs"><span><a class="on" href="#fr-shell">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-shell">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div><figure><img src="shells.jpg" alt="" width="960" height="540" loading="lazy"><figcaption>Un atelier où on fabrique les bombes.</figcaption></figure><nav class="toc" aria-label="Sommaire"><div><span>Sommaire</span><button data-h="masquer" data-s="afficher">masquer</button></div><ol><li><a href="#fr-shell-1">Guides</a></li><li><a href="#fr-shell-2">Corriger une erreur</a></li><li><a href="#fr-shell-3">Ce que tu verras</a></li><li><a href="#fr-shell-4">La double boule</a></li></ol></nav>
 <ol>
 <li>Clic droit sur une table avec du parchemin pour plier une demi-coque. Elle commence en S. Tant qu'elle est vide, un clic droit dessus avec 5 feuilles de plus en fait une M, puis encore 5 une L.</li>
 <li>Clic droit sur les cases avec tes étoiles. Cliquer sur une étoile empile la suivante au-dessus, et Ctrl + Shift + clic droit remplit toute une ligne.</li>
@@ -937,7 +938,7 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>Pour un effet de bombe, clic droit avec son ingrédient.</li>
 <li>Clic droit à main nue sur une case sans étoile pour fermer la bombe.</li>
 </ol>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Demi-coque</th>
@@ -971,11 +972,11 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tr>
 </tbody>
 </table></div>
-<p><strong>Guides</strong> : Shift + clic droit sur la demi-coque pour entourer en vert une boule ou un anneau.</p>
-<p><strong>Corriger une erreur</strong> : clic droit à main nue sur une étoile pour la reprendre. Si les étoiles sont verrouillées, clique d'abord sur le centre pour retirer la poudre, puis l'effet, puis la petite bombe s'il y en a une.</p>
-<p><strong>Ce que tu verras</strong> : chaque étoile en donne 3 dans le ciel. Le bord du haut de la demi-coque est le contour de l'éclatement, vu de l'endroit où tu allumes le tube. Les étoiles du dessous remplissent l'avant et l'arrière.</p>
+<h2 id="fr-shell-1">Guides</h2><p>Shift + clic droit sur la demi-coque pour entourer en vert une boule ou un anneau.</p>
+<h2 id="fr-shell-2">Corriger une erreur</h2><p>Clic droit à main nue sur une étoile pour la reprendre. Si les étoiles sont verrouillées, clique d'abord sur le centre pour retirer la poudre, puis l'effet, puis la petite bombe s'il y en a une.</p>
+<h2 id="fr-shell-3">Ce que tu verras</h2><p>Chaque étoile en donne 3 dans le ciel. Le bord du haut de la demi-coque est le contour de l'éclatement, vu de l'endroit où tu allumes le tube. Les étoiles du dessous remplissent l'avant et l'arrière.</p>
 <p><strong>La poudre au centre</strong> règle la largeur de l'éclatement :</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Poudre</th>
@@ -1031,7 +1032,7 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tbody>
 </table></div>
 <p>Sans poudre au centre, la bombe brûle en montant, aux couleurs de ses étoiles.</p>
-<p><strong>La double boule</strong> : une M peut contenir une S fermée en son centre, une L une S ou une M. Les deux éclatent en même temps, l'une dans l'autre, chacune avec ses couleurs et son effet.</p>
+<h2 id="fr-shell-4">La double boule</h2><p>Une M peut contenir une S fermée en son centre, une L une S ou une M. Les deux éclatent en même temps, l'une dans l'autre, chacune avec ses couleurs et son effet.</p>
 <ul>
 <li>Clic droit sur la demi-coque avec la petite bombe, avant de mettre la poudre. Une seule par bombe.</li>
 <li>À poudre égale, la boule du milieu est deux fois moins large que la grande. C'est la poudre de la petite qui règle sa largeur.</li>
@@ -1039,9 +1040,9 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>Pour le risque dans le tube, seule compte la bombe la plus chargée des deux.</li>
 <li>Une M qui contient déjà une S peut aller dans une L : cela fait trois boules.</li>
 </ul>
-</section><section id="fr-effects"><h2>Effets de bombe et traînées</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-effects" lang="fr" data-t="Effets de bombe et traînées"><h1>Effets de bombe et traînées</h1><div class="tabs"><span><a class="on" href="#fr-effects">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-effects">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div>
 <p><strong>Les effets</strong> se mettent dans la demi-coque ouverte, un seul par bombe. Chacun demande 1 ingrédient.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Effet</th>
@@ -1083,7 +1084,7 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tbody>
 </table></div>
 <p><strong>Les traînées</strong> se mettent sur une bombe fermée. Pose-la au sol ou sur une table avec Shift + clic droit, puis clic droit dessus avec 1 ingrédient. Une traînée ne s'enlève plus.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Traînée</th>
@@ -1109,22 +1110,22 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tr>
 </tbody>
 </table></div>
-</section><section id="fr-crate"><h2>La caisse à bombes</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-crate" lang="fr" data-t="La caisse à bombes"><h1>La caisse à bombes</h1><div class="tabs"><span><a class="on" href="#fr-crate">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-crate">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div>
 <p>Seulement avec le mod Carry On. Carry On 2 demande aussi CarryOnLib.</p>
 <ul>
 <li><strong>Recette</strong> : 2 planches, 1 cerclage, 2 planches / corde, vide, corde / 2 planches par case. Un seul bois.</li>
 <li><strong>Contenu</strong> : 48 S, 8 M ou 4 L, une seule taille à la fois. Clic droit avec des bombes pour en mettre une, à main nue pour en reprendre une. Avec Ctrl, autant que possible.</li>
 <li><strong>Transport</strong> : maintiens Shift + clic droit, mains vides. Les bombes restent dedans.</li>
-</ul>
-</section><section id="fr-several-tubes"><h2>Tirer plusieurs tubes</h2>
-<p><strong>La ficelle de synchro</strong> : tous les tubes reliés partent au même moment. 1 ficelle de lin entourée de 4 poudres donne 4 ficelles.</p>
+</ul><div class="recs"><table class="wt rec"><tr><th>Ingrédients</th><th>Recette</th></tr><tr><td>10x Planche<br>1x Cerclage<br>2x Corde</td><td class="gc"><div class="gr"><i title="Planche">Planche<sub>2</sub></i><i title="Cerclage">Cerclage</i><i title="Planche">Planche<sub>2</sub></i><i title="Corde">Corde</i><i></i><i title="Corde">Corde</i><i title="Planche">Planche<sub>2</sub></i><i title="Planche">Planche<sub>2</sub></i><i title="Planche">Planche<sub>2</sub></i></div><i class="out">Caisse</i></td></tr></table></div>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-several-tubes" lang="fr" data-t="Tirer plusieurs tubes"><h1>Tirer plusieurs tubes</h1><div class="tabs"><span><a class="on" href="#fr-several-tubes">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-several-tubes">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div>
+<h2 id="fr-several-tubes-1">La ficelle de synchro</h2><p>Tous les tubes reliés partent au même moment. 1 ficelle de lin entourée de 4 poudres donne 4 ficelles.</p>
 <ul>
 <li>Clic droit sur un tube avec la ficelle, puis sur un autre, à 5 blocs au plus. Refais la même chose pour la reprendre.</li>
 <li>Un tube peut avoir plusieurs ficelles, et on peut mélanger les tailles.</li>
 <li>Allume un seul des tubes. La ficelle brûle entièrement.</li>
 </ul>
-<p><strong>Les mèches au sol</strong> : pour allumer de loin, ou tirer les tubes l'un après l'autre.</p>
-<div class="scroll" tabindex="0"><table>
+<h2 id="fr-several-tubes-2">Les mèches au sol</h2><p>Pour allumer de loin, ou tirer les tubes l'un après l'autre.</p>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Mèche</th>
@@ -1151,11 +1152,11 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>Pour attendre plus longtemps, clic droit sur un morceau avec d'autres mèches de la même sorte : jusqu'à 10 par bloc, soit 50 secondes pour la lente.</li>
 <li>Un tube qu'on allume met aussi le feu à la mèche devant son encoche : une ligne peut donc aller de tube en tube.</li>
 <li>Casser un morceau devant le feu l'arrête.</li>
-</ul>
-</section><section id="fr-tilting"><h2>Pencher un tube</h2>
+</ul><div class="recs"><table class="wt rec"><tr><th>Ingrédients</th><th>Recette</th></tr><tr><td>4x Poudre<br>1x Ficelle de lin</td><td class="gc"><div class="gr"><i></i><i title="Poudre">Poudre</i><i></i><i title="Poudre">Poudre</i><i title="Ficelle de lin">Ficelle de lin</i><i title="Poudre">Poudre</i><i></i><i title="Poudre">Poudre</i><i></i></div><i class="out">4 ficelles de synchro</i></td></tr></table><table class="wt rec"><tr><th>Ingrédients</th><th>Recette</th></tr><tr><td>1x Poudre<br>1x Ficelle de lin</td><td class="gc"><div class="gr"><i></i><i title="Poudre">Poudre</i><i></i><i></i><i title="Ficelle de lin">Ficelle de lin</i><i></i><i></i><i></i><i></i></div><i class="out">4 mèches lentes</i></td></tr></table><table class="wt rec"><tr><th>Ingrédients</th><th>Recette</th></tr><tr><td>2x Poudre<br>1x Ficelle de lin</td><td class="gc"><div class="gr"><i></i><i></i><i></i><i title="Poudre">Poudre</i><i title="Ficelle de lin">Ficelle de lin</i><i title="Poudre">Poudre</i><i></i><i></i><i></i></div><i class="out">4 mèches rapides</i></td></tr></table></div>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-tilting" lang="fr" data-t="Pencher un tube"><h1>Pencher un tube</h1><div class="tabs"><span><a class="on" href="#fr-tilting">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-tilting">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div>
 <p>Vise le tube avec une clé. Le clic droit le pousse loin de toi, le clic gauche le ramène vers toi, de 10° à chaque fois. 0° est tout droit, 90° est couché par terre.</p>
 <p>Voici où la bombe éclate avec la poudre conseillée, sur un sol plat. Le premier nombre est la hauteur depuis le sol, le second la distance.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Angle</th>
@@ -1222,17 +1223,17 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tbody>
 </table></div>
 <p><strong>À partir de 50°, le tube tire devant lui.</strong> La bombe qui touche le sol ricoche jusqu'à la fin de sa mèche. Ne mets pas de bloc plein juste devant la bouche : la bombe resterait dans le tube et y exploserait.</p>
-<p><strong>La place qu'il faut au-delà de 30° :</strong></p>
+<h2 id="fr-tilting-1">La place qu'il faut au-delà de 30°</h2>
 <ul>
 <li>S : deux au plus par bloc, côte à côte.</li>
 <li>M et L : ils dépassent sur le bloc de devant. Pour un L, ce bloc doit être libre.</li>
 <li>Couché, le tube a son encoche à l'arrière : la mèche au sol doit arriver par là.</li>
 </ul>
 <p><strong>Pour un éventail</strong>, mets un tube droit au milieu, penche les autres de plus en plus vers l'extérieur, et relie-les tous à la ficelle.</p>
-</section><section id="fr-small-shells"><h2>Petites bombes dans un gros tube</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-small-shells" lang="fr" data-t="Petites bombes dans un gros tube"><h1>Petites bombes dans un gros tube</h1><div class="tabs"><span><a class="on" href="#fr-small-shells">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-small-shells">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div>
 <p>Un tube M contient jusqu'à 4 bombes S. Un L contient jusqu'à 16 S ou 4 M. Ne mélange pas les tailles, mais toutes les couleurs et tous les effets vont ensemble. Ctrl + clic droit en charge autant qu'il en rentre.</p>
 <p>Les petites bombes partent ensemble, s'écartent et éclatent en une seconde. <strong>Elles montent moins haut qu'une grosse bombe tirée avec la même poudre :</strong></p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Chargement</th>
@@ -1254,9 +1255,9 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tr>
 </tbody>
 </table></div>
-</section><section id="fr-fountains"><h2>Fontaines d'étoiles</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-fountains" lang="fr" data-t="Fontaines d'étoiles"><h1>Fontaines d'étoiles</h1><div class="tabs"><span><a class="on" href="#fr-fountains">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-fountains">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div>
 <p>Mets des étoiles dans un tube, sans poudre ni bombe, et allume-le. Elles brûlent une par seconde, en commençant par la dernière posée.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Tube</th>
@@ -1287,22 +1288,22 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tbody>
 </table></div>
 <p>Tu peux mélanger les couleurs et les effets d'étoile. Une fontaine n'est jamais dangereuse et ne fait pas fuir les animaux.</p>
-</section><section id="fr-sparklers"><h2>Bâtons à étincelles</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-sparklers" lang="fr" data-t="Bâtons à étincelles"><h1>Bâtons à étincelles</h1><div class="tabs"><span><a class="on" href="#fr-sparklers">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-sparklers">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div><figure><img src="pie.jpg" alt="" width="960" height="540" loading="lazy"><figcaption>Un bâton à étincelles sur une tarte.</figcaption></figure>
 <p>1 bâton + 1 résine + 1 poudre de charbon donnent 1 bâton à étincelles. Il s'allume comme une torche, sur un foyer allumé ou une torche posée.</p>
 <ul>
 <li>Il brûle 90 secondes, dans l'une ou l'autre main. Il attend dans l'inventaire, mais pas par terre.</li>
 <li>Nager l'éteint. Tu peux le rallumer.</li>
 <li>Il allume les tubes, les mèches, les bombes posées au sol et les autres bâtons plantés, rien d'autre. Il ne blesse pas et ne met pas le feu.</li>
 </ul>
-<p><strong>Effets</strong> : 1 à 4 bâtons neufs avec 1 ingrédient, toujours consommé. Crépitement, Clignotement et Poisson prennent les mêmes ingrédients que les étoiles. Pour le Changement de couleur, utilise une étoile rouge, verte, bleue, violette ou blanche : les étincelles passent peu à peu du doré à cette couleur.</p>
-<p><strong>Sur une tarte ou un pain</strong> : clic droit avec un bâton pour le planter, comme une bougie d'anniversaire. Une tarte cuite entière en prend 9, un pain 1.</p>
+<h2 id="fr-sparklers-1">Effets</h2><p>1 à 4 bâtons neufs avec 1 ingrédient, toujours consommé. Crépitement, Clignotement et Poisson prennent les mêmes ingrédients que les étoiles. Pour le Changement de couleur, utilise une étoile rouge, verte, bleue, violette ou blanche : les étincelles passent peu à peu du doré à cette couleur.</p>
+<h2 id="fr-sparklers-2">Sur une tarte ou un pain</h2><p>Clic droit avec un bâton pour le planter, comme une bougie d'anniversaire. Une tarte cuite entière en prend 9, un pain 1.</p>
 <ul>
 <li>Une torche, un allume-feu ou un bâton allumé les allume tous d'un coup.</li>
 <li>Ils brûlent aussi longtemps que dans la main, puis disparaissent.</li>
 <li>Pour en reprendre un, clic droit dessus à main nue. Pour prendre la tarte, clique à côté des bâtons.</li>
 <li>Si tu coupes une part, ses bâtons et celui du milieu tombent. Si tu prends la tarte, ils tombent tous.</li>
 </ul>
-</section><section id="fr-cannonball"><h2>Homme-canon</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-cannonball" lang="fr" data-t="Homme-canon"><h1>Homme-canon</h1><div class="tabs"><span><a class="on" href="#fr-cannonball">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-cannonball">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div>
 <p>Les tubes L sont creux. Place-toi au centre de la bouche pour descendre, et saute pour ressortir. Ça marche aussi dans un tube penché, jusqu'à 40°. Personne ne peut charger, couvrir ou pencher le tube tant que tu es dedans.</p>
 <p>Si tu es dans un L, ou debout sur un tube de n'importe quelle taille, quand il tire une bombe, tu t'envoles avec elle. Les animaux aussi.</p>
 <ul>
@@ -1310,7 +1311,7 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>Le départ fait 0,75 dégât par poudre dans le tube. La chute s'ajoute, et l'armure n'y change rien.</li>
 <li>Avec de la poudre sans bombe, tu restes au sol et tu prends 1,5 dégât par poudre. 10 poudres tuent un joueur qui a les 15 points de vie de base et pas d'armure.</li>
 </ul>
-</section><section id="fr-by-hand"><h2>Allumer une bombe à la main</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-by-hand" lang="fr" data-t="Allumer une bombe à la main"><h1>Allumer une bombe à la main</h1><div class="tabs"><span><a class="on" href="#fr-by-hand">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-by-hand">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div>
 <p>Pose une bombe au sol, puis maintiens le clic droit dessus avec une torche, un allume-feu ou un bâton à étincelles allumé. <strong>Elle explose après 5 secondes.</strong> Les autres bombes du même bloc partent juste après.</p>
 <p><strong>Elle blesse jusqu'à 7 blocs pour une S, 11 pour une M et 16 pour une L.</strong> Elle peut mettre le feu, mais ne casse rien. Un mur de blocs pleins protège.</p>
 <ul>
@@ -1318,11 +1319,11 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>Dans l'inventaire, la mèche s'arrête. Elle repart dès que tu reprends la bombe en main.</li>
 <li>Pour l'éteindre, jette-la dans l'eau, ou entre dans l'eau en la tenant. Elle est alors comme neuve.</li>
 </ul>
-<p><strong>La patate chaude</strong> : une bombe tirée qui a déjà rebondi, sur un mur, un plafond ou le sol, s'attrape d'un clic droit, main vide. Elle explose au moment prévu depuis le tir, même dans un sac ou un coffre, et rien ne l'éteint. Avec la poudre conseillée, une S éclate 1,8 seconde après le tir, une M 3 secondes, une L 4,7 secondes.</p>
+<h2 id="fr-by-hand-1">La patate chaude</h2><p>Une bombe tirée qui a déjà rebondi, sur un mur, un plafond ou le sol, s'attrape d'un clic droit, main vide. Elle explose au moment prévu depuis le tir, même dans un sac ou un coffre, et rien ne l'éteint. Avec la poudre conseillée, une S éclate 1,8 seconde après le tir, une M 3 secondes, une L 4,7 secondes.</p>
 <p><strong>Dans l'eau</strong>, une bombe qui explose ne blesse personne et ne met pas le feu. C'est le seul moyen de se débarrasser d'une patate chaude sans dégâts.</p>
-</section><section id="fr-accidents"><h2>Les accidents</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-accidents" lang="fr" data-t="Les accidents"><h1>Les accidents</h1><div class="tabs"><span><a class="on" href="#fr-accidents">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-accidents">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div>
 <p>Quand un tube explose, la bombe éclate au sol.</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Tube</th>
@@ -1362,9 +1363,9 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>Celui qui est dans le tube ou dessus au départ ne prend que les dégâts du tir.</li>
 </ul>
 <p><strong>Une bombe tirée qui touche un bloc</strong> rebondit et éclate au moment prévu, même si le bloc a été posé après le tir. À moins de 4 blocs du sol, elle est aussi dangereuse qu'une bombe allumée à la main.</p>
-</section><section id="fr-fire"><h2>Le feu et les explosions</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-fire" lang="fr" data-t="Le feu et les explosions"><h1>Le feu et les explosions</h1><div class="tabs"><span><a class="on" href="#fr-fire">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-fire">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div>
 <p>Ce qui peut partir sans que personne ne l'allume :</p>
-<div class="scroll" tabindex="0"><table>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>À côté de...</th>
@@ -1401,13 +1402,13 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 </tbody>
 </table></div>
 <p><strong>Le feu ne prend pas tout de suite.</strong> À chaque seconde, un tube ou une mèche a 40 % de chance de s'allumer, et une bombe 20 % d'exploser.</p>
-<p><strong>Pour te protéger :</strong></p>
+<h2 id="fr-fire-1">Pour te protéger</h2>
 <ul>
 <li>Un mur de blocs pleins arrête le feu.</li>
 <li>Un tube trempé ne s'allume pas.</li>
 <li>Un bloc renforcé résiste aux bombes du jeu.</li>
 </ul>
-</section><section id="fr-rain"><h2>La pluie et le parchemin</h2>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-rain" lang="fr" data-t="La pluie et le parchemin"><h1>La pluie et le parchemin</h1><div class="tabs"><span><a class="on" href="#fr-rain">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-rain">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div>
 <p><strong>Couvre tes tubes avec un parchemin vierge, sinon la pluie les trempe et ils ne s'allument plus.</strong></p>
 <ol>
 <li>Charge le tube d'abord : une fois couvert, on ne peut plus rien y mettre.</li>
@@ -1415,35 +1416,35 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li>Allume-le comme d'habitude. Le tir traverse la feuille, qui est perdue.</li>
 </ol>
 <p>Pour reprendre le parchemin, clic droit à main nue.</p>
-<p><strong>Sans parchemin, sous une forte pluie :</strong></p>
+<h2 id="fr-rain-1">Sans parchemin, sous une forte pluie</h2>
 <ul>
 <li>Le tube est trempé en 1 h 30 du jeu, environ 3 minutes.</li>
 <li>Plus il est mouillé, moins il tire haut, jusqu'à la moitié.</li>
 <li>Un tube penché prend moins l'eau, et un tube couché pas du tout.</li>
 <li>Une fois trempé, il doit sécher 1 h 30 du jeu avant de pouvoir être allumé. Sa poudre et sa bombe ne sont pas perdues.</li>
 </ul>
-<p><strong>Mèches et ficelles</strong> : elles ne se couvrent pas, et la pluie peut les éteindre. Sous une forte pluie, une ligne de 10 blocs va au bout 2 fois sur 10 en mèche lente, 7 fois sur 10 en rapide. On peut la rallumer là où elle s'est arrêtée.</p>
+<h2 id="fr-rain-2">Mèches et ficelles</h2><p>Elles ne se couvrent pas, et la pluie peut les éteindre. Sous une forte pluie, une ligne de 10 blocs va au bout 2 fois sur 10 en mèche lente, 7 fois sur 10 en rapide. On peut la rallumer là où elle s'est arrêtée.</p>
 <p>La neige ne fait rien.</p>
-</section><section id="fr-animals"><h2>Animaux, suie et fumée</h2>
-<p><strong>Animaux</strong></p>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-animals" lang="fr" data-t="Animaux, suie et fumée"><h1>Animaux, suie et fumée</h1><div class="tabs"><span><a class="on" href="#fr-animals">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-animals">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div><nav class="toc" aria-label="Sommaire"><div><span>Sommaire</span><button data-h="masquer" data-s="afficher">masquer</button></div><ol><li><a href="#fr-animals-1">Animaux</a></li><li><a href="#fr-animals-2">Suie</a></li><li><a href="#fr-animals-3">Fumée</a></li></ol></nav>
+<h2 id="fr-animals-1">Animaux</h2>
 <ul>
 <li>Les tirs et les éclatements les font fuir pendant 8 secondes, loups et ours compris.</li>
 <li>Distance : 40 blocs pour un S, 65 pour un M, 100 pour un L.</li>
 <li>Les bêtes d'élevage s'habituent à chaque génération, et n'ont plus peur à la dixième.</li>
 <li>Les marchands, les monstres, les poissons et les élans apprivoisés ne réagissent pas.</li>
 </ul>
-<p><strong>Suie</strong></p>
+<h2 id="fr-animals-2">Suie</h2>
 <ul>
 <li>Elle noircit un tube en 8 tirs environ. C'est seulement pour l'aspect.</li>
 <li>Pour le laver, maintiens le clic droit avec un arrosoir plein. La pluie ne suffit pas.</li>
 </ul>
-<p><strong>Fumée</strong></p>
+<h2 id="fr-animals-3">Fumée</h2>
 <ul>
 <li>Par temps calme et sec, elle reste jusqu'à 27 secondes et s'accumule si tu tires plusieurs bombes de suite.</li>
 <li>Par vent fort ou sous une forte pluie, elle part en 6 secondes environ.</li>
 </ul>
-</section><section id="fr-servers"><h2>Mode créatif et serveurs</h2>
-<div class="scroll" tabindex="0"><table>
+<div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article><article id="fr-servers" lang="fr" data-t="Mode créatif et serveurs"><h1>Mode créatif et serveurs</h1><div class="tabs"><span><a class="on" href="#fr-servers">Page</a><a href="https://mods.vintagestory.at/fireworks">Discussion</a></span><span><a href="https://mods.vintagestory.at/fireworks#tab-files">Télécharger</a></span></div><div class="langs"><b>Autres langues :</b><span><a href="#en-servers">English</a><b>français</b></span></div><div class="ver">Ce wiki est à jour pour Fireworks <b>1.3.0</b> et Vintage Story <b>1.22.8</b>.</div>
+<div class="scroll" tabindex="0"><table class="wt">
 <thead>
 <tr>
 <th>Commande</th>
@@ -1483,13 +1484,21 @@ footer{max-width:1240px;margin:0 auto;padding:30px 20px 100px}.up{position:fixed
 <li><strong>Terrains protégés</strong> : un accident ne brûle et ne casse rien là où celui qui a allumé ne peut pas construire. Un feu fait dehors ne fait rien partir dedans. Une bombe jetée chez quelqu'un n'y met pas le feu, sauf si tous ceux qui l'ont eue en main peuvent y construire.</li>
 <li><strong>Sans combat entre joueurs</strong> : un tir, un choc ou un accident ne blesse pas d'autre joueur que celui qui l'a allumé. Une bombe passée de main en main ne blesse plus aucun joueur. Une bombe partie à cause d'un feu voisin blesse quand même tout le monde.</li>
 <li><strong>Distance</strong> : au-delà de ta distance d'affichage, le feu d'artifice n'est pas dessiné, on l'entend seulement. Les joueurs à plus de 1600 blocs ne reçoivent rien.</li>
-</ul></section></main></div>
-<footer><a href="https://mods.vintagestory.at/fireworks">Page du mod</a></footer><a class="up" href="#fr-menu">Menu</a></div><script>{const R=document.documentElement,bs=[...document.querySelectorAll('.sw button')];
-const set=l=>{R.dataset.lang=R.lang=l;bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.to===l));try{localStorage.setItem('lang',l)}catch{}};
-const go=()=>{const m=/^#(en|fr)-/.exec(location.hash);if(!m)return false;set(m[1]);document.getElementById(location.hash.slice(1))?.scrollIntoView();return true};
+</ul><div class="clear"></div><table class="nb"><tr><th colspan="2">Les sujets de Fireworks</th></tr><tr><th>Commencer</th><td><a href="#fr-first-launch">Premier tir</a> • <a href="#fr-tubes">Les tubes et la poudre</a></td></tr><tr><th>Fabriquer</th><td><a href="#fr-stars">Les étoiles</a> • <a href="#fr-shell">Fabriquer une bombe</a> • <a href="#fr-effects">Effets de bombe et traînées</a> • <a href="#fr-crate">La caisse à bombes</a></td></tr><tr><th>Tirer</th><td><a href="#fr-several-tubes">Tirer plusieurs tubes</a> • <a href="#fr-tilting">Pencher un tube</a> • <a href="#fr-small-shells">Petites bombes dans un gros tube</a> • <a href="#fr-fountains">Fontaines d'étoiles</a> • <a href="#fr-sparklers">Bâtons à étincelles</a></td></tr><tr><th>Danger</th><td><a href="#fr-cannonball">Homme-canon</a> • <a href="#fr-by-hand">Allumer une bombe à la main</a> • <a href="#fr-accidents">Les accidents</a> • <a href="#fr-fire">Le feu et les explosions</a></td></tr><tr><th>Monde et serveur</th><td><a href="#fr-rain">La pluie et le parchemin</a> • <a href="#fr-animals">Animaux, suie et fumée</a> • <a href="#fr-servers">Mode créatif et serveurs</a></td></tr></table></article></main></div>
+<footer><p data-l="en" lang="en">Wiki of the Fireworks mod, by Super_miam. This is not the official Vintage Story Wiki.</p><p data-l="fr" lang="fr">Wiki du mod Fireworks, par Super_miam. Ce n'est pas le wiki officiel de Vintage Story.</p></footer><script>{const R=document.documentElement,$=s=>[...document.querySelectorAll(s)],all=$('article'),bs=$('.sw button'),q=document.getElementById('q'),res=document.getElementById('res');
+R.classList.add('js');
+const NAME={en:'Fireworks Wiki',fr:'Wiki Fireworks'},PH={"en": "Search the Fireworks Wiki", "fr": "Rechercher dans le wiki Fireworks"},NONE={"en": "No page found.", "fr": "Aucune page trouvée."};let cur='menu',lang='en';
+const show=(id,sub)=>{const a=document.getElementById(id);if(!a||a.tagName!=='ARTICLE')return false;lang=id.slice(0,2);cur=id.slice(3);all.forEach(x=>x.classList.toggle('now',x===a));R.dataset.lang=R.lang=lang;q.placeholder=PH[lang];q.setAttribute('aria-label',PH[lang]);bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.to===lang));$('.sb a').forEach(x=>x.hash==='#'+id?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));document.title=a.dataset.t+' - '+NAME[lang];try{localStorage.setItem('lang',lang)}catch{}
+if(sub)document.getElementById(sub).scrollIntoView();else scrollTo(0,0);return true};
+const go=()=>{const h=location.hash.slice(1);if(!h)return false;const e=document.getElementById(h);const a=e&&e.closest('article');return a?show(a.id,a.id===h?'':h):false};
 let first=/^fr/i.test(navigator.language)?'fr':'en';try{first=localStorage.getItem('lang')||first}catch{}
-if(!go())set(first==='fr'?'fr':'en');addEventListener('hashchange',go);
-let now='menu';const seen=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){now=e.target.id.slice(3);document.querySelectorAll('aside a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}},{rootMargin:'-15% 0px -75% 0px'});
-document.querySelectorAll('section,header').forEach(s=>seen.observe(s));
-const low=()=>document.body.classList.toggle('low',scrollY>innerHeight*.9);addEventListener('scroll',low,{passive:true});low();
-bs.forEach(b=>b.onclick=()=>{const l=b.dataset.to;set(l);document.getElementById(l+'-'+now)?.scrollIntoView({behavior:'instant'})});}</script></body></html>
+if(!go())show((first==='fr'?'fr':'en')+'-menu');addEventListener('hashchange',()=>{close();if(!go())show(lang+'-menu')});
+bs.forEach(b=>b.onclick=()=>{location.hash=b.dataset.to+'-'+cur});
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash&&a.hash===location.hash&&a.origin===location.origin&&a.pathname===location.pathname){close();go()}if(!e.target.closest('.se'))close()});
+$('.toc button').forEach(b=>b.onclick=()=>{b.textContent=b.closest('.toc').classList.toggle('off')?b.dataset.s:b.dataset.h});
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),idx=all.filter(a=>!a.id.endsWith('-menu')).map(a=>{const c=a.cloneNode(true);c.querySelectorAll('.nb,.tabs,.langs,.ver,.toc,h1').forEach(x=>x.remove());const t=[...c.querySelectorAll('p,li,td,th,h2')].map(x=>x.textContent.trim()).join(' · ').replace(/\s+/g,' ');return{id:a.id,t:a.dataset.t,x:t,n:norm(t),m:norm(a.dataset.t)}});
+function close(){res.hidden=true}
+const find=()=>{const w=norm(q.value.trim());res.replaceChildren();if(w.length<2)return close();const hit=idx.filter(o=>o.id.startsWith(lang)&&(o.m.includes(w)||o.n.includes(w))).sort((a,b)=>b.m.includes(w)-a.m.includes(w)).slice(0,8);
+for(const o of hit){const a=document.createElement('a'),b=document.createElement('b'),s=document.createElement('span'),i=o.n.indexOf(w);a.href='#'+o.id;b.textContent=o.t;s.textContent=i<0?'':(i>30?'… ':'')+o.x.slice(Math.max(0,i-30),i+70)+' …';a.append(b,s);res.append(a)}
+if(!hit.length){const p=document.createElement('p');p.textContent=NONE[lang];res.append(p)}res.hidden=false};
+q.oninput=find;q.onfocus=find;q.onkeydown=e=>{if(e.key==='Enter'){const a=res.querySelector('a');if(a){location.hash=a.hash;q.value='';q.blur();close()}}if(e.key==='Escape')close()};}</script></body></html>
